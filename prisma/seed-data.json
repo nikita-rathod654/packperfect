@@ -1,0 +1,3461 @@
+{
+  "siteImages": {
+    "logo": "/images/site/packperfect-logo.png",
+    "headerBadge": "/images/site/packperfect-header.png",
+    "aboutHero": "/images/site/about-hero.jpg",
+    "aboutBanner": "/images/site/about-banner.png",
+    "aboutWorkshop": "/images/site/about-workshop.jpg",
+    "contactBanner": "/images/site/contact-banner.jpg"
+  },
+  "categories": [
+    {
+      "name": "Filling Machines",
+      "slug": "filler",
+      "description": "High-performance Filling Machines manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/pneumatic-liquid-filler-double-head-1.png",
+      "sortOrder": 1,
+      "isFeatured": true
+    },
+    {
+      "name": "Sealing Machines",
+      "slug": "sealer",
+      "description": "High-performance Sealing Machines manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/sealer-1.png",
+      "sortOrder": 2,
+      "isFeatured": true
+    },
+    {
+      "name": "Packing Machines (Automatic)",
+      "slug": "automatic",
+      "description": "High-performance Packing Machines (Automatic) manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/automatic-pouch-sealing-pa-1000-1.png",
+      "sortOrder": 3,
+      "isFeatured": true
+    },
+    {
+      "name": "Labelling Machines",
+      "slug": "labelling",
+      "description": "High-performance Labelling Machines manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/flat-bottle-labelling-pa-60-1.png",
+      "sortOrder": 4,
+      "isFeatured": true
+    },
+    {
+      "name": "Coding & Inkjet Printers",
+      "slug": "inkjet-printer",
+      "description": "High-performance Coding & Inkjet Printers manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/online-inkjet-printer-pa-p100-12-7mm-25mm-1.png",
+      "sortOrder": 5,
+      "isFeatured": true
+    },
+    {
+      "name": "Vacuum Packaging",
+      "slug": "vaccum",
+      "description": "High-performance Vacuum Packaging manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/external-vacuum-pa-600a-1.png",
+      "sortOrder": 6,
+      "isFeatured": true
+    },
+    {
+      "name": "Wrapping Machines",
+      "slug": "wrapping",
+      "description": "High-performance Wrapping Machines manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/stretch-wrapping-pa-800-1.png",
+      "sortOrder": 7,
+      "isFeatured": true
+    },
+    {
+      "name": "Conveyor Systems",
+      "slug": "conveyor",
+      "description": "High-performance Conveyor Systems manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/paging-conveyor-pa-fa300-1.png",
+      "sortOrder": 8,
+      "isFeatured": true
+    },
+    {
+      "name": "Flowwrap Machines",
+      "slug": "flowwrap",
+      "description": "High-performance Flowwrap Machines manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/pouch-packing-flow-wrap-1.png",
+      "sortOrder": 9,
+      "isFeatured": false
+    },
+    {
+      "name": "Automatic L Sealer",
+      "slug": "automatic-l-sealer",
+      "description": "High-performance Automatic L Sealer manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/automatic-l-sealer-pa-l450-1.png",
+      "sortOrder": 10,
+      "isFeatured": false
+    },
+    {
+      "name": "Shrink Tunnel",
+      "slug": "shrink-tunnel",
+      "description": "High-performance Shrink Tunnel manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/shrink-tunnel-1.png",
+      "sortOrder": 11,
+      "isFeatured": false
+    },
+    {
+      "name": "Box Strapping",
+      "slug": "box-strapping",
+      "description": "High-performance Box Strapping manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/automatic-box-strapping-pa-b200-1.png",
+      "sortOrder": 12,
+      "isFeatured": false
+    },
+    {
+      "name": "Carton Machine",
+      "slug": "carton-machine",
+      "description": "High-performance Carton Machine manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/carton-sealing-machine-pa-5050a-1.png",
+      "sortOrder": 13,
+      "isFeatured": false
+    },
+    {
+      "name": "Induction Sealer",
+      "slug": "induction-sealer",
+      "description": "High-performance Induction Sealer manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/manual-induction-sealer-pa-600c-1.png",
+      "sortOrder": 14,
+      "isFeatured": false
+    },
+    {
+      "name": "Cup Sealer",
+      "slug": "cup-sealer",
+      "description": "High-performance Cup Sealer manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/semi-automatic-cup-sealer-pa-862-1.png",
+      "sortOrder": 15,
+      "isFeatured": false
+    },
+    {
+      "name": "Capping Machine",
+      "slug": "capping",
+      "description": "High-performance Capping Machine manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/manual-capping-pa-1-1.png",
+      "sortOrder": 16,
+      "isFeatured": false
+    },
+    {
+      "name": "Weighing Machine",
+      "slug": "weighing-machine",
+      "description": "High-performance Weighing Machine manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/weighing-machine-pa-w1000-1.png",
+      "sortOrder": 17,
+      "isFeatured": false
+    },
+    {
+      "name": "Pad Printer",
+      "slug": "pad-printer",
+      "description": "High-performance Pad Printer manufactured and supplied by Packperfect Automation for industrial and commercial packaging lines.",
+      "imageUrl": "/images/products/pad-printing-pa-300c-1.png",
+      "sortOrder": 18,
+      "isFeatured": false
+    }
+  ],
+  "products": [
+    {
+      "name": "Online Inkjet Printer PA - P100 (12.7MM/25MM)",
+      "slug": "online-inkjet-printer-pa-p100-12-7mm-25mm",
+      "sku": "PA-ONLINE-INK",
+      "modelCode": "12.7MM/25MM",
+      "shortDesc": "An Online Inkjet Printer PA-P100 (12.7 mm / 25 mm) is a thermal inkjet coding solution used for automated or handheld product and packaging marking . It offers adjustable print height (often 12.7 mm), supports printing o",
+      "description": "<p>An <strong>Online Inkjet Printer PA-P100 (12.7 mm / 25 mm)</strong> is a <strong>thermal inkjet coding solution</strong> used for <strong>automated or handheld product and packaging marking</strong>. It offers adjustable print height (often 12.7 mm), supports printing of batch info, dates, barcodes, and more, and is versatile enough for use on cartons, bottles, plastic, metal, and other surfaces — making it a key tool in production and packaging environments.&nbsp;Online Inkjet Printer PA - P100 (12.7MM/25MM)</p>",
+      "specifications": {
+        "Category": "inkjet-printer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/online-inkjet-printer-pa-p100-12-7mm-25mm-1.png",
+      "images": [
+        {
+          "url": "/images/products/online-inkjet-printer-pa-p100-12-7mm-25mm-1.png",
+          "alt": "Online Inkjet Printer PA - P100 (12.7MM/25MM)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Online Inkjet Printer PA - P100 (12.7MM/25MM) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the versatile Online Inkjet Printer PA - P100 (12.7MM/25MM) for efficient product marking. Perfect for packaging, the PA - P100 enhances productivity.",
+      "categorySlugs": [
+        "inkjet-printer"
+      ]
+    },
+    {
+      "name": "Double Chamber Vacuum (PA - 600/2SA)",
+      "slug": "double-chamber-vacuum-pa-600-2sa",
+      "sku": "PA-DOUBLE-CHA",
+      "modelCode": "PA - 600/2SA",
+      "shortDesc": "A double chamber vacuum packaging machine like the PA‑600/2SA is a semi‑automatic chamber vacuum sealer equipped with two vacuum chambers side by side. Each chamber has its own seal bar and vacuum pump and operates in an",
+      "description": "<p>A <strong>double chamber vacuum packaging machine</strong> like the PA‑600/2SA is a <strong>semi‑automatic chamber vacuum sealer equipped with two vacuum chambers</strong> side by side. Each chamber has its own <strong>seal bar and vacuum pump</strong> and operates in an <strong>alternating cycle</strong> — while one chamber is being loaded or unloaded, the other is being evacuated and sealed — which dramatically <strong>improves packaging throughput</strong> compared with a single‑chamber machine.</p>",
+      "specifications": {
+        "Category": "vaccum",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 174999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/double-chamber-vacuum-pa-600-2sa-1.png",
+      "images": [
+        {
+          "url": "/images/products/double-chamber-vacuum-pa-600-2sa-1.png",
+          "alt": "Double Chamber Vacuum (PA - 600/2SA)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Double Chamber Vacuum (PA - 600/2SA) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Double Chamber Vacuum (PA - 600/2SA). Boost packaging throughput with this advanced Double Chamber Vacuum today!",
+      "categorySlugs": [
+        "vaccum"
+      ]
+    },
+    {
+      "name": "External Vacuum (PA 600A)",
+      "slug": "external-vacuum-pa-600a",
+      "sku": "PA-EXTERNAL-V",
+      "modelCode": "PA 600A",
+      "shortDesc": "An external vacuum packaging machine (like a PA-600A class unit) is a non-chamber vacuum sealer that removes air from bags externally , then seals the bag with heat to create an airtight package . Unlike chamber models w",
+      "description": "<p>An <strong>external vacuum packaging machine</strong> (like a PA-600A class unit) is a <strong>non-chamber vacuum sealer</strong> that removes air from bags <strong>externally</strong>, then seals the bag with heat to create an <strong>airtight package</strong>. Unlike chamber models where the product is placed fully inside a sealed chamber, external vacuum machines only require the <strong>bag mouth</strong> to be placed under the vacuum head.</p>",
+      "specifications": {
+        "Category": "vaccum",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 59999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/external-vacuum-pa-600a-1.png",
+      "images": [
+        {
+          "url": "/images/products/external-vacuum-pa-600a-1.png",
+          "alt": "External Vacuum (PA 600A)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "External Vacuum (PA 600A) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the External Vacuum (PA 600A) for efficient packaging. This External Vacuum (PA 600A) offers airtight sealing for freshness. Visit now!",
+      "categorySlugs": [
+        "vaccum"
+      ]
+    },
+    {
+      "name": "Manual Induction Sealer (PA-600c)",
+      "slug": "manual-induction-sealer-pa-600c",
+      "sku": "PA-MANUAL-IND",
+      "modelCode": "PA-600c",
+      "shortDesc": "A Manual Induction Sealer like the PA-600C uses electromagnetic induction to bond an aluminium foil liner (inside a cap) to the neck of a bottle or container , producing a tamper-evident, airtight and leak-proof seal — w",
+      "description": "<p>A <strong>Manual Induction Sealer</strong> like the <strong>PA-600C</strong> uses <strong>electromagnetic induction</strong> to bond an <strong>aluminium foil liner</strong> (inside a cap) to the <strong>neck of a bottle or container</strong>, producing a <strong>tamper-evident, airtight and leak-proof seal</strong> — without physical heat contact or adhesives.</p>",
+      "specifications": {
+        "Category": "induction-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 11999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/manual-induction-sealer-pa-600c-1.png",
+      "images": [
+        {
+          "url": "/images/products/manual-induction-sealer-pa-600c-1.png",
+          "alt": "Manual Induction Sealer (PA-600c)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Manual Induction Sealer (PA-600c) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Manual Induction Sealer (PA-600c) for airtight seals. Buy the Manual Induction Sealer (PA-600c) from our online store now!",
+      "categorySlugs": [
+        "induction-sealer"
+      ]
+    },
+    {
+      "name": "Weighing Machine (PA - W1000)",
+      "slug": "weighing-machine-pa-w1000",
+      "sku": "PA-WEIGHING-M",
+      "modelCode": "PA - W1000",
+      "shortDesc": "In industrial packaging and production contexts, a model like PA-W1000 generally suggests a weighing machine or platform scale rated around ~1000 kg capacity used to: Weighing Machine (PA - W1000)",
+      "description": "<p>In industrial packaging and production contexts, a model like <strong>PA-W1000</strong> generally suggests a <strong>weighing machine or platform scale rated around ~1000 kg capacity</strong> used to:&nbsp;Weighing Machine (PA - W1000)</p>",
+      "specifications": {
+        "Category": "weighing-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/weighing-machine-pa-w1000-1.png",
+      "images": [
+        {
+          "url": "/images/products/weighing-machine-pa-w1000-1.png",
+          "alt": "Weighing Machine (PA - W1000)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Weighing Machine (PA - W1000) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Weighing Machine (PA - W1000) for industrial needs. Ideal for packaging and production, this Weighing Machine (PA - W1000) handles ~1000 kg.",
+      "categorySlugs": [
+        "weighing-machine"
+      ]
+    },
+    {
+      "name": "Carton Sealing Machine (PA-5050A)",
+      "slug": "carton-sealing-machine-pa-5050a",
+      "sku": "PA-CARTON-SEA",
+      "modelCode": "PA-5050A",
+      "shortDesc": "A Semi-Automatic Carton Sealing Machine like the PA-5050A is designed to automate the taping of corrugated cartons (boxes) at the end of a packing line. It’s especially useful in warehouses, factories, and fulfillment ce",
+      "description": "<p>A <strong>Semi-Automatic Carton Sealing Machine</strong> like the PA-5050A is designed to <strong>automate the taping of corrugated cartons (boxes)</strong> at the end of a packing line. It’s especially useful in warehouses, factories, and fulfillment centres to <strong>increase throughput and improve seal quality</strong> compared with manual taping.</p>",
+      "specifications": {
+        "Category": "carton-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 95000,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/carton-sealing-machine-pa-5050a-1.png",
+      "images": [
+        {
+          "url": "/images/products/carton-sealing-machine-pa-5050a-1.png",
+          "alt": "Carton Sealing Machine (PA-5050A)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Carton Sealing Machine (PA-5050A) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Explore the Carton Sealing Machine (PA-5050A) to automate carton taping, boost efficiency, and enhance seal quality in your packing line.",
+      "categorySlugs": [
+        "carton-machine"
+      ]
+    },
+    {
+      "name": "Semi-automatic Cup Sealer (PA-862)",
+      "slug": "semi-automatic-cup-sealer-pa-862",
+      "sku": "PA-SEMI-AUTOM",
+      "modelCode": "PA-862",
+      "shortDesc": "A Semi-automatic Cup Sealer is a heat-sealing machine that combines manual cup placement with automatic sealing actions : Semi-automatic Cup Sealer (PA-862)",
+      "description": "<p>A <strong>Semi-automatic Cup Sealer</strong> is a <strong>heat-sealing machine</strong> that combines <strong>manual cup placement with automatic sealing actions</strong>:&nbsp;Semi-automatic Cup Sealer (PA-862)</p>",
+      "specifications": {
+        "Category": "cup-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 14999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/semi-automatic-cup-sealer-pa-862-1.png",
+      "images": [
+        {
+          "url": "/images/products/semi-automatic-cup-sealer-pa-862-1.png",
+          "alt": "Semi-automatic Cup Sealer (PA-862)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Semi-automatic Cup Sealer (PA-862) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Semi-automatic Cup Sealer (PA-862) for efficient sealing. Perfect for businesses, the Semi-automatic Cup Sealer (PA-862) is easy to use!",
+      "categorySlugs": [
+        "cup-sealer"
+      ]
+    },
+    {
+      "name": "Pneumatic Liquid Filler (Double Head)",
+      "slug": "pneumatic-liquid-filler-double-head",
+      "sku": "PA-PNEUMATIC-",
+      "modelCode": "Double Head",
+      "shortDesc": "A pneumatic liquid filling machine (double head) uses compressed air (pneumatic system) to power a piston or diaphragm that accurately dispenses liquid into containers. With two filling nozzles , it fills two bottles or ",
+      "description": "<p>A <strong>pneumatic liquid filling machine (double head)</strong> uses <strong>compressed air (pneumatic system)</strong> to power a piston or diaphragm that accurately dispenses liquid into containers. With <strong>two filling nozzles</strong>, it fills <strong>two bottles or jars at once</strong>, effectively <strong>doubling output</strong> compared with single-head models.&nbsp;Pneumatic Liquid Filler (Double Head)</p>",
+      "specifications": {
+        "Category": "filler",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 69999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/pneumatic-liquid-filler-double-head-1.png",
+      "images": [
+        {
+          "url": "/images/products/pneumatic-liquid-filler-double-head-1.png",
+          "alt": "Pneumatic Liquid Filler (Double Head)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Pneumatic Liquid Filler (Double Head) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of our Pneumatic Liquid Filler (Double Head). Double your output with precision. Shop our Pneumatic Liquid Filler today!",
+      "categorySlugs": [
+        "filler"
+      ]
+    },
+    {
+      "name": "Capping (PA-1)",
+      "slug": "manual-capping-pa-1",
+      "sku": "PA-MANUAL-CAP",
+      "modelCode": "PA-1",
+      "shortDesc": "Capping refers to the process of applying and securing caps, lids, or closures onto containers (such as bottles, jars, tubes, cans) as part of a packaging line. The goal is to provide a leak-proof, secure closure that pr",
+      "description": "<p><strong>Capping</strong> refers to the <strong>process of applying and securing caps, lids, or closures onto containers</strong> (such as bottles, jars, tubes, cans) as part of a packaging line. The goal is to provide a <strong>leak-proof, secure closure</strong> that protects product quality, avoids contamination and spillage, and gives a <strong>professional finish</strong> to packaged goods.&nbsp;Capping (PA-1)</p>",
+      "specifications": {
+        "Category": "capping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/manual-capping-pa-1-1.png",
+      "images": [
+        {
+          "url": "/images/products/manual-capping-pa-1-1.png",
+          "alt": "Capping (PA-1)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Capping (PA-1) | Manufacturers Suppliers, Exporters In Mumbai India Vasai  Pack Perfect",
+      "seoDescription": "Discover Capping (PA-1) solutions for leak-proof, secure closures. Enhance product quality and avoid contamination with Capping (PA-1) today!",
+      "categorySlugs": [
+        "capping"
+      ]
+    },
+    {
+      "name": "Shrink Tunnel (PA-3020)",
+      "slug": "shrink-tunnel-pa-3020",
+      "sku": "PA-SHRINK-TUN",
+      "modelCode": "PA-3020",
+      "shortDesc": "A shrink tunnel machine is a heat-based conveyor tunnel used in packaging to shrink heat-sensitive plastic films (such as PVC, POF, or PP) tightly around products. The “3020” designation refers to the tunnel opening size",
+      "description": "<p>A <strong>shrink tunnel machine</strong> is a <strong>heat-based conveyor tunnel</strong> used in packaging to <strong>shrink heat-sensitive plastic films</strong> (such as PVC, POF, or PP) tightly around products. The “3020” designation refers to the tunnel opening size — approximately <strong>300 mm wide × 200 mm high</strong> — making it suitable for <strong>small to medium packages</strong> like boxes, bottles, jars, cartons, and multipacks.Shrink Tunnel (PA-3020)</p>",
+      "specifications": {
+        "Category": "shrink-tunnel",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/shrink-tunnel-pa-3020-1.png",
+      "images": [
+        {
+          "url": "/images/products/shrink-tunnel-pa-3020-1.png",
+          "alt": "Shrink Tunnel (PA-3020)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Shrink Tunnel (PA-3020)",
+      "seoDescription": "Discover the Shrink Tunnel (PA-3020) for efficient packaging. Perfect for small to medium packages, the Shrink Tunnel (PA-3020) ensures a tight fit.",
+      "categorySlugs": [
+        "shrink-tunnel"
+      ]
+    },
+    {
+      "name": "Weighing Machine",
+      "slug": "weighing-machine",
+      "sku": "PA-WEIGHING-M",
+      "modelCode": null,
+      "shortDesc": "A Weighing Machine (also known as an Online Check Weigher ) is an automatic in-line weighing system used to measure and verify the weight of packed products during production. It is widely used in pharmaceutical, food, c",
+      "description": "<p>A <strong>Weighing Machine</strong> (also known as an <strong>Online Check Weigher</strong>) is an automatic in-line weighing system used to measure and verify the weight of packed products during production. It is widely used in <strong>pharmaceutical, food, cosmetic and FMCG packaging lines</strong>.</p><p>The packed product passes over a high-accuracy load cell mounted on a weighing conveyor. The system automatically measures the weight while the product is in motion and compares it with the preset target weight and tolerance limits.</p>",
+      "specifications": {
+        "Category": "weighing-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/weighing-machine-1.png",
+      "images": [
+        {
+          "url": "/images/products/weighing-machine-1.png",
+          "alt": "Weighing Machine",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Weighing Machine | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover our high-accuracy Weighing Machine for precise weight measurement in production lines. Perfect for pharmaceutical, food, and FMCG industries.",
+      "categorySlugs": [
+        "weighing-machine"
+      ]
+    },
+    {
+      "name": "Manual Cup Sealer (PA-802)",
+      "slug": "manual-cup-sealer-pa-802",
+      "sku": "PA-MANUAL-CUP",
+      "modelCode": "PA-802",
+      "shortDesc": "A Manual Cup Sealer is a lever- or hand-operated sealing machine used to create a leak-proof, airtight, tamper-evident seal on beverage and food cups — typically made of plastic, paper, or foil laminated material . Manua",
+      "description": "<p>A <strong>Manual Cup Sealer</strong> is a <strong>lever- or hand-operated sealing machine</strong> used to create a <strong>leak-proof, airtight, tamper-evident seal</strong> on beverage and food cups — typically made of <strong>plastic, paper, or foil laminated material</strong>.&nbsp;Manual Cup Sealer (PA-802)</p>",
+      "specifications": {
+        "Category": "cup-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 8999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/manual-cup-sealer-pa-802-1.png",
+      "images": [
+        {
+          "url": "/images/products/manual-cup-sealer-pa-802-1.png",
+          "alt": "Manual Cup Sealer (PA-802)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Manual Cup Sealer (PA-802) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Manual Cup Sealer (PA-802) for leak-proof, airtight seals on beverage and food cups. Shop now for the Manual Cup Sealer (PA-802)!",
+      "categorySlugs": [
+        "cup-sealer"
+      ]
+    },
+    {
+      "name": "Hand Held Inkjet Printer PA - H100 (12.7MM/25MM)",
+      "slug": "hand-held-inkjet-printer-pa-h100-12-7mm-25mm",
+      "sku": "PA-HAND-HELD-",
+      "modelCode": "12.7MM/25MM",
+      "shortDesc": "A Hand Held Inkjet Printer (PA-H100) is a portable thermal inkjet coding device used for on-the-spot marking on products and packaging. It’s widely used in industries requiring batch printing, date coding, text, barcodes",
+      "description": "<p>A <strong>Hand Held Inkjet Printer (PA-H100)</strong> is a <strong>portable thermal inkjet coding device</strong> used for <strong>on-the-spot marking</strong> on products and packaging. It’s widely used in industries requiring <strong>batch printing, date coding, text, barcodes, QR codes, serial numbers, and logos</strong> across various surfaces.</p><p>Hand Held Inkjet Printer PA - H100 (12.7MM/25MM)</p>",
+      "specifications": {
+        "Category": "inkjet-printer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 39999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/hand-held-inkjet-printer-pa-h100-12-7mm-25mm-1.png",
+      "images": [
+        {
+          "url": "/images/products/hand-held-inkjet-printer-pa-h100-12-7mm-25mm-1.png",
+          "alt": "Hand Held Inkjet Printer PA - H100 (12.7MM/25MM)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Hand Held Inkjet Printer PA - H100 (12.7MM/25MM) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the versatile Hand Held Inkjet Printer PA - H100 (12.7MM/25MM) for efficient on-the-spot marking. Perfect for batch printing needs!",
+      "categorySlugs": [
+        "inkjet-printer"
+      ]
+    },
+    {
+      "name": "Shrink Tunnel",
+      "slug": "shrink-tunnel",
+      "sku": "PA-SHRINK-TUN",
+      "modelCode": null,
+      "shortDesc": "A Shrink Tunnel is a heat-based packaging machine used to shrink plastic film tightly around products after they are wrapped and sealed. It is commonly used in food, beverage, pharmaceutical, cosmetic and industrial pack",
+      "description": "<p>A <strong>Shrink Tunnel</strong> is a heat-based packaging machine used to shrink plastic film tightly around products after they are wrapped and sealed. It is commonly used in <strong>food, beverage, pharmaceutical, cosmetic and industrial packaging lines</strong>.</p><p>After the product is wrapped with shrink film (PVC / POF / PE), it is passed through a heated tunnel. The controlled hot air inside the tunnel causes the film to shrink uniformly and tightly around the product, giving a clean and professional finish.</p>",
+      "specifications": {
+        "Category": "shrink-tunnel",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/shrink-tunnel-1.png",
+      "images": [
+        {
+          "url": "/images/products/shrink-tunnel-1.png",
+          "alt": "Shrink Tunnel",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Shrink Tunnel | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Explore our Shrink Tunnel selection! Perfect for efficient packaging, our Shrink Tunnel ensures a professional finish for various industries.",
+      "categorySlugs": [
+        "shrink-tunnel"
+      ]
+    },
+    {
+      "name": "Cup Sealer",
+      "slug": "cup-sealer",
+      "sku": "PA-CUP-SEALER",
+      "modelCode": null,
+      "shortDesc": "A Cup Sealer is a packaging machine used to seal pre-filled cups with laminated sealing film or foil to make them leak-proof and hygienic. It is widely used for water, juice, dairy, beverages, jelly and food products . T",
+      "description": "<p>A <strong>Cup Sealer</strong> is a packaging machine used to seal pre-filled cups with laminated sealing film or foil to make them leak-proof and hygienic. It is widely used for <strong>water, juice, dairy, beverages, jelly and food products</strong>.</p><p>The filled cup is placed in the cup holder (or automatically fed in automatic models). A pre-cut or roll sealing film is positioned over the cup mouth. The heated sealing head presses the film onto the cup rim to form a strong, leak-proof seal. The sealed cup is then discharged automatically.</p>",
+      "specifications": {
+        "Category": "cup-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/cup-sealer-1.png",
+      "images": [
+        {
+          "url": "/images/products/cup-sealer-1.png",
+          "alt": "Cup Sealer",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Cup Sealer | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover our Cup Sealer, the perfect packaging machine for leak-proof sealing of cups. Ideal for beverages and food. Shop Cup Sealer now!",
+      "categorySlugs": [
+        "cup-sealer"
+      ]
+    },
+    {
+      "name": "Semi-automatic Capping (PA-450)",
+      "slug": "semi-automatic-capping-pa-450",
+      "sku": "PA-SEMI-AUTOM",
+      "modelCode": "PA-450",
+      "shortDesc": "A Semi-Automatic Capping Machine (PA-450) is a packaging machine used to secure caps (lids/closures) onto containers like bottles and jars by combining manual positioning with automated tightening . This type of capping ",
+      "description": "<p>A <strong>Semi-Automatic Capping Machine (PA-450)</strong> is a packaging machine used to <strong>secure caps (lids/closures)</strong> onto containers like <strong>bottles and jars</strong> by combining <strong>manual positioning</strong> with <strong>automated tightening</strong>. This type of capping system is especially suitable for <strong>small to medium-scale production lines</strong> where full automation isn’t necessary but consistent, reliable capping is desired.</p>",
+      "specifications": {
+        "Category": "capping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/semi-automatic-capping-pa-450-1.png",
+      "images": [
+        {
+          "url": "/images/products/semi-automatic-capping-pa-450-1.png",
+          "alt": "Semi-automatic Capping (PA-450)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Semi-automatic Capping (PA-450) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of Semi-automatic Capping (PA-450) for your production line. Perfect for reliable and consistent capping needs.",
+      "categorySlugs": [
+        "capping"
+      ]
+    },
+    {
+      "name": "Online Inkjet Printer 7\" Display",
+      "slug": "online-inkjet-printer-7-display",
+      "sku": "PA-ONLINE-INK",
+      "modelCode": null,
+      "shortDesc": "An online inkjet printer with a 7″ display is an industrial thermal inkjet (TIJ) coding machine designed to print variable data (dates, batch codes, serial numbers, barcodes, QR codes, logos, etc.) continuously on items ",
+      "description": "<p>An <strong>online inkjet printer with a 7″ display</strong> is an <strong>industrial thermal inkjet (TIJ) coding machine</strong> designed to print <strong>variable data (dates, batch codes, serial numbers, barcodes, QR codes, logos, etc.)</strong> continuously on items moving on a conveyor line. These printers are widely used in <strong>food &amp; beverage, pharmaceuticals, FMCG, cosmetics, manufacturing, and logistics</strong> for <strong>high-speed, automated marking</strong> without slowing production.</p>",
+      "specifications": {
+        "Category": "inkjet-printer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 34999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/online-inkjet-printer-7-display-1.png",
+      "images": [
+        {
+          "url": "/images/products/online-inkjet-printer-7-display-1.png",
+          "alt": "Online Inkjet Printer 7\" Display",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Online Inkjet Printer 7\" Display | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the versatile Online Inkjet Printer 7\" Display, perfect for high-speed, automated marking in various industries. Shop Online Inkjet Printer 7\" Display now!",
+      "categorySlugs": [
+        "inkjet-printer"
+      ]
+    },
+    {
+      "name": "Capping",
+      "slug": "capping",
+      "sku": "PA-CAPPING",
+      "modelCode": null,
+      "shortDesc": "A Capping Machine is used to automatically place and tighten caps or closures on filled bottles and containers to ensure a secure, leak-proof seal. It is an essential machine in pharmaceutical, food, beverage, cosmetic a",
+      "description": "<p>A <strong>Capping Machine</strong> is used to automatically place and tighten caps or closures on filled bottles and containers to ensure a secure, leak-proof seal. It is an essential machine in <strong>pharmaceutical, food, beverage, cosmetic and chemical packaging lines</strong>.</p><p>After filling, bottles are transferred by conveyor to the capping station. Caps are automatically fed through a cap feeder and chute. The capping heads pick and place the caps on the bottles and apply controlled torque to tighten them accurately. The capped bottles are then discharged automatically to the next machine.</p>",
+      "specifications": {
+        "Category": "capping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/capping-1.png",
+      "images": [
+        {
+          "url": "/images/products/capping-1.png",
+          "alt": "Capping",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Capping | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Explore our Capping solutions for secure, leak-proof seals. Discover the Capping Machine's role in efficient packaging lines. Visit now!",
+      "categorySlugs": [
+        "capping"
+      ]
+    },
+    {
+      "name": "Manual Induction Sealer (PA-500)",
+      "slug": "manual-induction-sealer-pa-500",
+      "sku": "PA-MANUAL-IND",
+      "modelCode": "PA-500",
+      "shortDesc": "A manual induction sealer is a hand-held electromagnetic sealing device used to apply an induction foil seal onto containers (typically bottles/jars) after caps are placed but before packing/shipping . It uses electromag",
+      "description": "<p>A <strong>manual induction sealer</strong> is a <strong>hand-held electromagnetic sealing device</strong> used to apply an <strong>induction foil seal</strong> onto containers (typically bottles/jars) <strong>after caps are placed but before packing/shipping</strong>. It uses <strong>electromagnetic induction heating</strong> to melt an aluminum foil liner inside a cap so it bonds directly to the container rim — creating a <strong>leak-proof, airtight, and tamper-evident seal</strong> without contact with the foil itself.&nbsp;Manual Induction Sealer (PA-500)</p>",
+      "specifications": {
+        "Category": "induction-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 12999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/manual-induction-sealer-pa-500-1.png",
+      "images": [
+        {
+          "url": "/images/products/manual-induction-sealer-pa-500-1.png",
+          "alt": "Manual Induction Sealer (PA-500)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Manual Induction Sealer (PA-500) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Manual Induction Sealer (PA-500) for leak-proof, airtight seals. Ideal for small businesses. Shop the Manual Induction Sealer (PA-500) now!",
+      "categorySlugs": [
+        "induction-sealer"
+      ]
+    },
+    {
+      "name": "Shrink Tunnel (PA - 4525)",
+      "slug": "shrink-tunnel-pa-4525",
+      "sku": "PA-SHRINK-TUN",
+      "modelCode": "PA - 4525",
+      "shortDesc": "A shrink tunnel like the 4525 (often denoting a 450 mm wide × 250 mm high tunnel opening ) is part of a heat shrink packaging line . Once products are wrapped loosely in shrink film (e.g., PVC, POF, or PP), they pass thr",
+      "description": "<p>A <strong>shrink tunnel</strong> like the <em>4525</em> (often denoting a <strong>450 mm wide × 250 mm high tunnel opening</strong>) is part of a <strong>heat shrink packaging line</strong>. Once products are wrapped loosely in shrink film (e.g., PVC, POF, or PP), they pass through a <strong>heated tunnel with a conveyor</strong>. Inside, <strong>hot air circulates evenly to shrink the film tightly</strong> around the product’s shape, creating a <strong>secure, neat, and protective pack</strong>.&nbsp;Shrink Tunnel (PA - 4525)</p>",
+      "specifications": {
+        "Category": "shrink-tunnel",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/shrink-tunnel-pa-4525-1.png",
+      "images": [
+        {
+          "url": "/images/products/shrink-tunnel-pa-4525-1.png",
+          "alt": "Shrink Tunnel (PA - 4525)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Shrink Tunnel (PA - 4525) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Shrink Tunnel (PA - 4525) for heat shrink packaging. Perfect for creating secure, neat packs with Shrink Tunnel (PA - 4525).",
+      "categorySlugs": [
+        "shrink-tunnel"
+      ]
+    },
+    {
+      "name": "Sealer",
+      "slug": "sealer",
+      "sku": "PA-SEALER",
+      "modelCode": null,
+      "shortDesc": "A Sealer is a packaging machine used to securely seal pouches, bags, or containers to protect products from leakage, contamination and external damage. It provides strong and uniform sealing using controlled heat and pre",
+      "description": "<p>A <strong>Sealer</strong> is a packaging machine used to securely seal pouches, bags, or containers to protect products from leakage, contamination and external damage. It provides strong and uniform sealing using controlled heat and pressure, ensuring safe storage and longer shelf life of packed materials.</p><p>The sealer is widely used in <strong>pharmaceutical, food, cosmetic, chemical and industrial packaging</strong> applications for sealing laminated pouches, plastic bags and films.</p>",
+      "specifications": {
+        "Category": "sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/sealer-1.png",
+      "images": [
+        {
+          "url": "/images/products/sealer-1.png",
+          "alt": "Sealer",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Sealer | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the perfect Sealer for your packaging needs. Our Sealer ensures strong, uniform seals for safe storage and longer shelf life. Explore now!",
+      "categorySlugs": [
+        "sealer"
+      ]
+    },
+    {
+      "name": "Online Induction (PA-6000)",
+      "slug": "online-induction-pa-6000",
+      "sku": "PA-ONLINE-IND",
+      "modelCode": "PA-6000",
+      "shortDesc": "An Online Induction Sealing Machine (PA-6000) is a continuous, conveyor-integrated induction cap/seal generator mounted inline on a packaging line . It uses electromagnetic induction to heat a foil layer (usually on a li",
+      "description": "<p>An <strong>Online Induction Sealing Machine (PA-6000)</strong> is a <strong>continuous, conveyor-integrated induction cap/seal generator</strong> mounted <strong>inline on a packaging line</strong>. It uses <strong>electromagnetic induction</strong> to heat a foil layer (usually on a liner inside a cap) to <strong>fuse it onto the container neck</strong>, creating an <strong>airtight, leak-proof, tamper-evident seal</strong> as products travel on a conveyor.</p><p>Unlike handheld or offline units, an <strong>online induction sealer</strong> is designed for <strong>high-speed automated production lines</strong> — synchronized with filling, capping, and labeling machines for seamless package sealing and throughput automation.</p>",
+      "specifications": {
+        "Category": "induction-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/online-induction-pa-6000-1.png",
+      "images": [
+        {
+          "url": "/images/products/online-induction-pa-6000-1.png",
+          "alt": "Online Induction (PA-6000)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Online Induction (PA-6000) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Online Induction (PA-6000) for high-speed sealing. Perfect for automated production lines, the Online Induction (PA-6000) ensures airtight seals.",
+      "categorySlugs": [
+        "induction-sealer"
+      ]
+    },
+    {
+      "name": "Vaccum",
+      "slug": "vaccum",
+      "sku": "PA-VACCUM",
+      "modelCode": null,
+      "shortDesc": "A Vacuum Packaging Machine is used to remove air from the pouch or package and seal it tightly, helping to protect products from moisture, oxidation and contamination. It improves product freshness, increases shelf life ",
+      "description": "<p>A <strong>Vacuum Packaging Machine</strong> is used to remove air from the pouch or package and seal it tightly, helping to protect products from moisture, oxidation and contamination. It improves product freshness, increases shelf life and ensures clean, compact and secure packaging.</p><p>Vacuum machines are widely used in <strong>pharmaceutical, food processing, cosmetic, chemical and industrial packaging</strong> applications.&nbsp;Vaccum</p>",
+      "specifications": {
+        "Category": "vaccum",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/vaccum-1.png",
+      "images": [
+        {
+          "url": "/images/products/vaccum-1.png",
+          "alt": "Vaccum",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Vaccum | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the perfect Vaccum Packaging Machine for your needs. Enhance freshness, extend shelf life, and secure packaging with our top-rated Vaccum.",
+      "categorySlugs": [
+        "vaccum"
+      ]
+    },
+    {
+      "name": "Automatic Egg Printer",
+      "slug": "automatic-egg-printer",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": null,
+      "shortDesc": "An Automatic Egg Printer is a special non-contact inkjet printing system designed to print identification codes directly on eggs at high speed. It is widely used in poultry farms, egg grading plants and packing stations ",
+      "description": "<p>An <strong>Automatic Egg Printer</strong> is a special non-contact inkjet printing system designed to print identification codes directly on eggs at high speed. It is widely used in <strong>poultry farms, egg grading plants and packing stations</strong> for traceability and regulatory marking.</p><p>Eggs move automatically on rollers or a conveyor. As each egg passes under the printing head, the machine prints the required information on the eggshell surface without stopping the line. The printing is synchronized with egg movement to ensure accurate positioning.</p>",
+      "specifications": {
+        "Category": "inkjet-printer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 84999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-egg-printer-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-egg-printer-1.png",
+          "alt": "Automatic Egg Printer",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic Egg Printer | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Automatic Egg Printer for efficient egg marking. Our Automatic Egg Printer ensures high-speed, precise printing for your farm needs.",
+      "categorySlugs": [
+        "inkjet-printer"
+      ]
+    },
+    {
+      "name": "Filler",
+      "slug": "filler",
+      "sku": "PA-FILLER",
+      "modelCode": null,
+      "shortDesc": "A Filling Machine (Filler) is used to accurately fill liquid, semi-liquid or viscous products into bottles, jars or containers in a controlled and hygienic manner. It ensures precise dosing, high productivity and minimal",
+      "description": "<p>A <strong>Filling Machine (Filler)</strong> is used to accurately fill liquid, semi-liquid or viscous products into bottles, jars or containers in a controlled and hygienic manner. It ensures precise dosing, high productivity and minimal product wastage.</p><p>Filling machines are widely used in <strong>pharmaceutical, food &amp; beverage, cosmetic, chemical and FMCG industries</strong>.</p>",
+      "specifications": {
+        "Category": "filler",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/filler-1.png",
+      "images": [
+        {
+          "url": "/images/products/filler-1.png",
+          "alt": "Filler",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Filler | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the perfect Filler for precise dosing and high productivity. This Filler ensures minimal wastage in pharmaceutical, food & beverage industries!",
+      "categorySlugs": [
+        "filler"
+      ]
+    },
+    {
+      "name": "Carton Sealing Machine (PA-D6050)",
+      "slug": "carton-sealing-machine-pa-d6050",
+      "sku": "PA-CARTON-SEA",
+      "modelCode": "PA-D6050",
+      "shortDesc": "A Carton Sealing Machine — also called a carton taping machine or box sealer — is equipment designed to automatically apply adhesive tape to the top and bottom flaps of a corrugated carton . It reduces manual labour, imp",
+      "description": "<p>A <strong>Carton Sealing Machine</strong> — also called a <strong>carton taping machine</strong> or <strong>box sealer</strong> — is equipment designed to automatically apply <strong>adhesive tape</strong> to the <strong>top and bottom flaps of a corrugated carton</strong>. It reduces manual labour, improves seal uniformity, and boosts throughput compared with hand-taping. These can work <strong>standalone</strong> or be integrated into a <strong>packaging line</strong> after filling and product placement.</p><p>Carton Sealing Machine (PA-D6050)</p>",
+      "specifications": {
+        "Category": "carton-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/carton-sealing-machine-pa-d6050-1.png",
+      "images": [
+        {
+          "url": "/images/products/carton-sealing-machine-pa-d6050-1.png",
+          "alt": "Carton Sealing Machine (PA-D6050)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Carton Sealing Machine (PA-D6050) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Carton Sealing Machine (PA-D6050) for seamless packaging. Boost productivity with the Carton Sealing Machine (PA-D6050).",
+      "categorySlugs": [
+        "carton-machine"
+      ]
+    },
+    {
+      "name": "Manual Labelling Machine",
+      "slug": "manual-labelling-machine",
+      "sku": "PA-MANUAL-LAB",
+      "modelCode": null,
+      "shortDesc": "A manual labelling machine is a hand-operated device that helps apply self-adhesive labels onto products (such as bottles, jars, tubes, cartons, etc.) more accurately and consistently than purely hand-peeling and stickin",
+      "description": "<p>A <strong>manual labelling machine</strong> is a <strong>hand-operated device</strong> that helps apply self-adhesive labels onto products (such as bottles, jars, tubes, cartons, etc.) more <strong>accurately and consistently</strong> than purely hand-peeling and sticking. It doesn’t require electricity or complex setup, making it ideal for <strong>small production volumes, start-ups, pilot batches, and low-cost operations</strong>.</p>",
+      "specifications": {
+        "Category": "labelling",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 15999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/manual-labelling-machine-1.png",
+      "images": [
+        {
+          "url": "/images/products/manual-labelling-machine-1.png",
+          "alt": "Manual Labelling Machine",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Manual Labelling Machine | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the perfect Manual Labelling Machine for your needs. Our Manual Labelling Machine ensures precise and consistent label application.",
+      "categorySlugs": [
+        "labelling"
+      ]
+    },
+    {
+      "name": "Flat Bottle Labelling (PA 60)",
+      "slug": "flat-bottle-labelling-pa-60",
+      "sku": "PA-FLAT-BOTTL",
+      "modelCode": "PA 60",
+      "shortDesc": "A flat bottle labelling machine (like the PA-60 class) is used to apply adhesive labels to the flat sides of bottles, jars, cans, boxes, or containers rather than just round surfaces. These machines are typically semi-au",
+      "description": "<p>A <strong>flat bottle labelling machine</strong> (like the PA-60 class) is used to <strong>apply adhesive labels to the flat sides of bottles, jars, cans, boxes, or containers</strong> rather than just round surfaces. These machines are typically <strong>semi-automatic or fully automatic</strong> and can be integrated into conveyor lines or used as standalone units.</p>",
+      "specifications": {
+        "Category": "labelling",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 99999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/flat-bottle-labelling-pa-60-1.png",
+      "images": [
+        {
+          "url": "/images/products/flat-bottle-labelling-pa-60-1.png",
+          "alt": "Flat Bottle Labelling (PA 60)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Flat Bottle Labelling (PA 60) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover efficient Flat Bottle Labelling (PA 60) solutions for your packaging needs. Ideal for various containers, explore Flat Bottle Labelling (PA 60) now!",
+      "categorySlugs": [
+        "labelling"
+      ]
+    },
+    {
+      "name": "Automatic Cup Sealer (PA - 680)",
+      "slug": "automatic-cup-sealer-pa-680",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": "PA - 680",
+      "shortDesc": "Here’s a look at Automatic Cup Sealers like the PA-680 — machines designed for fast, consistent, and hands-free sealing of drink and food cups in cafes, juice bars, bubble tea shops, dessert outlets, and small packaging ",
+      "description": "<p>Here’s a look at <strong>Automatic Cup Sealers</strong> like the <strong>PA-680</strong> — machines designed for <strong>fast, consistent, and hands-free sealing of drink and food cups</strong> in cafes, juice bars, bubble tea shops, dessert outlets, and small packaging lines. These machines automate the heat-sealing of film over filled cups (plastic, paper, PET, etc.) to deliver <strong>leak-proof, hygienic seals</strong>.</p>",
+      "specifications": {
+        "Category": "cup-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 24999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-cup-sealer-pa-680-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-cup-sealer-pa-680-1.png",
+          "alt": "Automatic Cup Sealer (PA - 680)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic Cup Sealer (PA - 680) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Automatic Cup Sealer (PA - 680) for efficient, hands-free sealing in cafes and juice bars. Perfect your packaging with Automatic Cup Sealer (PA - 680)!",
+      "categorySlugs": [
+        "cup-sealer"
+      ]
+    },
+    {
+      "name": "Weighing Machine (PA-W100)",
+      "slug": "weighing-machine-pa-w100",
+      "sku": "PA-WEIGHING-M",
+      "modelCode": "PA-W100",
+      "shortDesc": "Here are some good weighing machine / industrial platform scale options you might consider for a Weighing Machine (PA-W100) — typically a 100 kg capacity weighing solution used in industrial, packaging, warehouse, retail",
+      "description": "<p>Here are some good <strong>weighing machine / industrial platform scale options</strong> you might consider for a <strong>Weighing Machine (PA-W100)</strong> — typically a <strong>100 kg capacity weighing solution</strong> used in industrial, packaging, warehouse, retail, and material handling workflows:</p>",
+      "specifications": {
+        "Category": "weighing-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/weighing-machine-pa-w100-1.png",
+      "images": [
+        {
+          "url": "/images/products/weighing-machine-pa-w100-1.png",
+          "alt": "Weighing Machine (PA-W100)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Weighing Machine (PA-W100) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the best Weighing Machine (PA-W100) for industrial and retail needs. Explore our online store for reliable Weighing Machine (PA-W100) options!",
+      "categorySlugs": [
+        "weighing-machine"
+      ]
+    },
+    {
+      "name": "Automatic L Sealer (PA-L450)",
+      "slug": "automatic-l-sealer-pa-l450",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": "PA-L450",
+      "shortDesc": "An Automatic L Sealer is a heat-sealing packaging machine that wraps products in a plastic film (typically PVC, POF, or PE), then cuts and seals the film in an “L” pattern around the product. After sealing, the package i",
+      "description": "<p>An <strong>Automatic L Sealer</strong> is a <strong>heat-sealing packaging machine</strong> that wraps products in a plastic film (typically PVC, POF, or PE), then <strong>cuts and seals the film in an “L” pattern</strong> around the product. After sealing, the package is usually sent into a <strong>shrink tunnel</strong> where the film <strong>shrinks tightly</strong> around the item to create a protective, tamper-evident package.&nbsp;Automatic L Sealer (PA-L450)</p>",
+      "specifications": {
+        "Category": "automatic-l-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 309999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-l-sealer-pa-l450-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-l-sealer-pa-l450-1.png",
+          "alt": "Automatic L Sealer (PA-L450)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic L Sealer (PA-L450) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Automatic L Sealer (PA-L450) for secure packaging. Explore our Automatic L Sealer (PA-L450) for your needs.",
+      "categorySlugs": [
+        "automatic-l-sealer"
+      ]
+    },
+    {
+      "name": "Automatic L Sealer Box Strapping",
+      "slug": "automatic-l-sealer-box-strapping",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": null,
+      "shortDesc": "An Automatic L-Sealer is a fully automatic shrink wrapping machine used to wrap products or cartons with shrink film before passing them into a shrink tunnel. It is widely used in pharmaceutical, food, cosmetic and FMCG ",
+      "description": "<p>An <strong>Automatic L-Sealer</strong> is a fully automatic shrink wrapping machine used to wrap products or cartons with shrink film before passing them into a shrink tunnel. It is widely used in <strong>pharmaceutical, food, cosmetic and FMCG packaging lines</strong>.</p><p>Products are automatically fed into the sealing area by an in-feed conveyor. The L-shaped sealing frame seals and cuts the shrink film around the product. The wrapped pack is then automatically transferred to the shrink tunnel for final shrinking.&nbsp;Automatic L Sealer Box Strapping</p>",
+      "specifications": {
+        "Category": "automatic-l-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-l-sealer-box-strapping-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-l-sealer-box-strapping-1.png",
+          "alt": "Automatic L Sealer Box Strapping",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic L Sealer Box Strapping | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover our Automatic L Sealer Box Strapping machines for efficient packaging. Perfect for pharmaceutical, food, and FMCG lines. Shop now!",
+      "categorySlugs": [
+        "automatic-l-sealer"
+      ]
+    },
+    {
+      "name": "Automatic",
+      "slug": "automatic",
+      "sku": "PA-AUTOMATIC",
+      "modelCode": null,
+      "shortDesc": "An Automatic Shrink Tunnel is a fully automatic heat shrinking machine used in continuous packaging lines to shrink plastic film tightly over products after automatic sealing. It works in line with automatic L-sealers, s",
+      "description": "<p>An <strong>Automatic Shrink Tunnel</strong> is a fully automatic heat shrinking machine used in continuous packaging lines to shrink plastic film tightly over products after automatic sealing. It works in line with <strong>automatic L-sealers, side sealers or sleeve wrapping machines</strong>.</p><p>The automatically sealed and film-wrapped product is transferred by an in-feed conveyor into the shrink tunnel. Inside the tunnel, controlled hot air circulation shrinks the film uniformly around the product. The packed product is discharged automatically through the out-feed conveyor without manual handling.</p>",
+      "specifications": {
+        "Category": "sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-1.png",
+          "alt": "Automatic",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic | Manufacturers Suppliers, Exporters In Mumbai India Vasai  | Pack Perfect",
+      "seoDescription": "Discover the efficiency of our Automatic Shrink Tunnel. Perfect for seamless packaging, Automatic solutions streamline your operations. Visit us now!",
+      "categorySlugs": [
+        "sealer"
+      ]
+    },
+    {
+      "name": "Weighing Machine (PA-W500)",
+      "slug": "weighing-machine-pa-w500",
+      "sku": "PA-WEIGHING-M",
+      "modelCode": "PA-W500",
+      "shortDesc": "A Weighing Machine (PA-W500) typically refers to a digital industrial weighing scale with a capacity of around 500 kg — ideal for medium-to-large items or bulk loads in industrial environments. These scales usually inclu",
+      "description": "<p>A <strong>Weighing Machine (PA-W500)</strong> typically refers to a <strong>digital industrial weighing scale</strong> with a <strong>capacity of around 500 kg</strong> — ideal for medium-to-large items or bulk loads in industrial environments. These scales usually include:</p>",
+      "specifications": {
+        "Category": "weighing-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/weighing-machine-pa-w500-1.png",
+      "images": [
+        {
+          "url": "/images/products/weighing-machine-pa-w500-1.png",
+          "alt": "Weighing Machine (PA-W500)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Weighing Machine (PA-W500) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Weighing Machine (PA-W500) for precise measurements of up to 500 kg. Ideal for industrial use, shop the Weighing Machine (PA-W500) now!",
+      "categorySlugs": [
+        "weighing-machine"
+      ]
+    },
+    {
+      "name": "Semi-auto Carton Sealing Machine (PA - 5050Z)",
+      "slug": "semi-auto-carton-sealing-machine-pa-5050z",
+      "sku": "PA-SEMI-AUTO-",
+      "modelCode": "PA - 5050Z",
+      "shortDesc": "A Semi-Automatic Carton Sealing Machine (PA-5050Z) is packaging equipment that closes and seals the top (and sometimes bottom) flaps of corrugated cartons using adhesive tape. It’s designed to boost speed, consistency, a",
+      "description": "<p>A <strong>Semi-Automatic Carton Sealing Machine (PA-5050Z)</strong> is packaging equipment that <strong>closes and seals the top (and sometimes bottom) flaps of corrugated cartons</strong> using adhesive tape. It’s designed to boost speed, consistency, and ergonomics over manual taping in warehouses, production lines, or e-commerce operations.</p>",
+      "specifications": {
+        "Category": "carton-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 185000,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/semi-auto-carton-sealing-machine-pa-5050z-1.png",
+      "images": [
+        {
+          "url": "/images/products/semi-auto-carton-sealing-machine-pa-5050z-1.png",
+          "alt": "Semi-auto Carton Sealing Machine (PA - 5050Z)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Semi-auto Carton Sealing Machine (PA - 5050Z) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Semi-auto Carton Sealing Machine (PA - 5050Z) for efficient, consistent carton sealing. Perfect for warehouses and e-commerce operations.",
+      "categorySlugs": [
+        "carton-machine"
+      ]
+    },
+    {
+      "name": "Single Chamber Vacuum Sealer (PA - 400/2E)",
+      "slug": "single-chamber-vacuum-sealer-pa-400-2e",
+      "sku": "PA-SINGLE-CHA",
+      "modelCode": "PA - 400/2E",
+      "shortDesc": "A single chamber vacuum sealer like the PA‑400/2E is a chamber‑style vacuum packaging machine designed to remove air from packaging bags and seal them in an airtight chamber . The product and the bag are placed inside th",
+      "description": "<p>A <strong>single chamber vacuum sealer</strong> like the <strong>PA‑400/2E</strong> is a <strong>chamber‑style vacuum packaging machine</strong> designed to <strong>remove air from packaging bags and seal them in an airtight chamber</strong>. The product and the bag are placed inside the chamber, and when the lid is closed, the machine pulls out the air from both the bag <strong>and the chamber</strong> before sealing — giving a <strong>strong, uniform vacuum</strong> and a reliable airtight seal.</p>",
+      "specifications": {
+        "Category": "vaccum",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 57999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/single-chamber-vacuum-sealer-pa-400-2e-1.png",
+      "images": [
+        {
+          "url": "/images/products/single-chamber-vacuum-sealer-pa-400-2e-1.png",
+          "alt": "Single Chamber Vacuum Sealer (PA - 400/2E)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Single Chamber Vacuum Sealer (PA - 400/2E) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Single Chamber Vacuum Sealer (PA - 400/2E) for airtight packaging. This chamber-style vacuum sealer ensures a strong, reliable seal.",
+      "categorySlugs": [
+        "vaccum"
+      ]
+    },
+    {
+      "name": "Weighing Machine (PA-5000)",
+      "slug": "weighing-machine-pa-5000",
+      "sku": "PA-WEIGHING-M",
+      "modelCode": "PA-5000",
+      "shortDesc": "A Weighing Machine (PA-5000) is typically an industrial weighing and filling scale designed to measure the weight of products, materials, or packages up to a specified range , and often used in packaging lines to ensure ",
+      "description": "<p>A <strong>Weighing Machine (PA-5000)</strong> is typically an <strong>industrial weighing and filling scale</strong> designed to <strong>measure the weight of products, materials, or packages up to a specified range</strong>, and often used in <strong>packaging lines</strong> to ensure products are within specified weight limits. These machines are often integrated with <strong>weighing scales and/or fillers</strong> so that measured quantities can be accurately counted, checked, or fed into subsequent packaging equipment. Such systems are key for <strong>quality control, regulatory compliance, consistent batches, and automated packaging</strong></p>",
+      "specifications": {
+        "Category": "weighing-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/weighing-machine-pa-5000-1.png",
+      "images": [
+        {
+          "url": "/images/products/weighing-machine-pa-5000-1.png",
+          "alt": "Weighing Machine (PA-5000)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Weighing Machine (PA-5000) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover precision with the Weighing Machine (PA-5000). Ideal for industrial use, this Weighing Machine (PA-5000) ensures accurate packaging.",
+      "categorySlugs": [
+        "weighing-machine"
+      ]
+    },
+    {
+      "name": "Shrink Tunnel (PA-4020)",
+      "slug": "shrink-tunnel-pa-4020",
+      "sku": "PA-SHRINK-TUN",
+      "modelCode": "PA-4020",
+      "shortDesc": "A shrink tunnel is a heated conveyor-style packaging machine that applies controlled hot air to shrink film (like PVC, POF, PP ) tightly around a product that has already been wrapped in shrink film. Shrink tunnels are t",
+      "description": "<p>A <strong>shrink tunnel</strong> is a <strong>heated conveyor-style packaging machine</strong> that applies <strong>controlled hot air</strong> to shrink film (like <strong>PVC, POF, PP</strong>) tightly around a product that has already been wrapped in shrink film. Shrink tunnels are typically used <strong>after an L-sealer or sleeve wrapper</strong> to produce neat, protective packaging with enhanced display appeal.&nbsp;Shrink Tunnel (PA-4020)</p>",
+      "specifications": {
+        "Category": "shrink-tunnel",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/shrink-tunnel-pa-4020-1.png",
+      "images": [
+        {
+          "url": "/images/products/shrink-tunnel-pa-4020-1.png",
+          "alt": "Shrink Tunnel (PA-4020)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Shrink Tunnel (PA-4020) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Shrink Tunnel (PA-4020) for perfect packaging. Our online store offers the Shrink Tunnel (PA-4020) for enhanced product display.",
+      "categorySlugs": [
+        "shrink-tunnel"
+      ]
+    },
+    {
+      "name": "Automatic Pouch Sealing (PA - 1000)",
+      "slug": "automatic-pouch-sealing-pa-1000",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": "PA - 1000",
+      "shortDesc": "An Automatic Pouch Sealing (or Pouch Packing) Machine like the PA-1000 is a fully automatic packaging system designed to form, fill, and seal pouches with your product at high speed and with minimal manual intervention. ",
+      "description": "<p>An <strong>Automatic Pouch Sealing (or Pouch Packing) Machine</strong> like the <strong>PA-1000</strong> is a <strong>fully automatic packaging system</strong> designed to <strong>form, fill, and seal pouches</strong> with your product at high speed and with minimal manual intervention. These machines are commonly used in <strong>food, FMCG, pharmaceuticals, chemicals, and consumer goods</strong> to improve packaging efficiency and ensure <strong>airtight, consistent seals</strong>.</p>",
+      "specifications": {
+        "Category": "automatic",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 149999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-pouch-sealing-pa-1000-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-pouch-sealing-pa-1000-1.png",
+          "alt": "Automatic Pouch Sealing (PA - 1000)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic Pouch Sealing (PA - 1000) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Automatic Pouch Sealing (PA - 1000) for efficient, high-speed packaging. Ideal for food, FMCG, and more. Enhance your sealing process now!",
+      "categorySlugs": [
+        "automatic"
+      ]
+    },
+    {
+      "name": "Automatic Pouch Packing (PA -100)",
+      "slug": "automatic-pouch-packing-pa-100",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": "PA -100",
+      "shortDesc": "An Automatic Pouch Packing Machine is a fully automatic packaging system that feeds, fills, and seals pouches in a continuous operation — ideal for high-efficiency packaging lines. It typically combines several functions",
+      "description": "<p>An <strong>Automatic Pouch Packing Machine</strong> is a <strong>fully automatic packaging system</strong> that <strong>feeds, fills, and seals pouches</strong> in a continuous operation — ideal for high-efficiency packaging lines. It typically combines several functions: pouch feed (from a roll or pre-made), product dosing, sealing, and cutting.&nbsp;Automatic Pouch Packing (PA -100)</p>",
+      "specifications": {
+        "Category": "automatic",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 79999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-pouch-packing-pa-100-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-pouch-packing-pa-100-1.png",
+          "alt": "Automatic Pouch Packing (PA -100)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic Pouch Packing (PA -100) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of Automatic Pouch Packing (PA -100). Streamline your packaging with the Automatic Pouch Packing (PA -100) machine today!",
+      "categorySlugs": [
+        "automatic"
+      ]
+    },
+    {
+      "name": "Pouch Packing (Flow Wrap)",
+      "slug": "pouch-packing-flow-wrap",
+      "sku": "PA-POUCH-PACK",
+      "modelCode": "Flow Wrap",
+      "shortDesc": "A Pouch Packing / Flow Wrap Machine is an automatic horizontal packaging machine used to wrap individual products in a continuous film and seal them in a pillow-type pouch. It is widely used in food, pharmaceutical, cosm",
+      "description": "<p>A <strong>Pouch Packing / Flow Wrap Machine</strong> is an automatic horizontal packaging machine used to wrap individual products in a continuous film and seal them in a pillow-type pouch. It is widely used in food, pharmaceutical, cosmetic and FMCG industries for high-speed, hygienic and attractive packaging.</p><p>The product is fed on a conveyor, the packaging film is formed around the product using a forming box, then a <strong>longitudinal (center) seal</strong> and <strong>cross seals</strong> are made to create a completely sealed pouch. The packed product is discharged continuously.</p>",
+      "specifications": {
+        "Category": "automatic, flowwrap",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 349999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/pouch-packing-flow-wrap-1.png",
+      "images": [
+        {
+          "url": "/images/products/pouch-packing-flow-wrap-1.png",
+          "alt": "Pouch Packing (Flow Wrap)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Pouch Packing (Flow Wrap) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover efficient Pouch Packing (Flow Wrap) solutions for high-speed, hygienic packaging. Ideal for food, pharma, cosmetics & FMCG industries.",
+      "categorySlugs": [
+        "automatic",
+        "flowwrap"
+      ]
+    },
+    {
+      "name": "Manual Coding PA - 8 (4 LINE)",
+      "slug": "manual-coding-pa-8-4-line",
+      "sku": "PA-MANUAL-COD",
+      "modelCode": "4 LINE",
+      "shortDesc": "",
+      "description": "<p>Manual Coding PA - 8 (4 LINE)</p>",
+      "specifications": {
+        "Category": "sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/manual-coding-pa-8-4-line-1.png",
+      "images": [
+        {
+          "url": "/images/products/manual-coding-pa-8-4-line-1.png",
+          "alt": "Manual Coding PA - 8 (4 LINE)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Manual Coding PA - 8 (4 LINE)",
+      "seoDescription": "",
+      "categorySlugs": [
+        "sealer"
+      ]
+    },
+    {
+      "name": "Labelling",
+      "slug": "labelling",
+      "sku": "PA-LABELLING",
+      "modelCode": null,
+      "shortDesc": "A Labelling Machine is used to apply self-adhesive labels accurately on bottles, jars, containers, boxes or cartons. It ensures precise label placement, neat appearance and high production efficiency, making it ideal for",
+      "description": "<p>A <strong>Labelling Machine</strong> is used to apply self-adhesive labels accurately on bottles, jars, containers, boxes or cartons. It ensures precise label placement, neat appearance and high production efficiency, making it ideal for organized and professional packaging.</p><p>Labelling machines are widely used in <strong>pharmaceutical, food &amp; beverage, cosmetic, chemical and FMCG industries</strong>.</p>",
+      "specifications": {
+        "Category": "labelling",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/labelling-1.png",
+      "images": [
+        {
+          "url": "/images/products/labelling-1.png",
+          "alt": "Labelling",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Labelling | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover our Labelling machines for precise and efficient label placement. Ideal for professional packaging, Labelling enhances your product's appeal.",
+      "categorySlugs": [
+        "labelling"
+      ]
+    },
+    {
+      "name": "Induction Sealer (PA-2000)",
+      "slug": "online-induction-sealer-pa-2000",
+      "sku": "PA-ONLINE-IND",
+      "modelCode": "PA-2000",
+      "shortDesc": "An Induction Sealer PA-2000 is an automatic/continuous electromagnetic induction sealing machine that sits inline on a conveyor in packaging and bottling operations. It uses high-frequency electromagnetic energy to heat ",
+      "description": "<p>An <strong>Induction Sealer PA-2000</strong> is an <strong>automatic/continuous electromagnetic induction sealing machine</strong> that sits <strong>inline on a conveyor</strong> in packaging and bottling operations. It uses <strong>high-frequency electromagnetic energy</strong> to heat the <strong>aluminum foil liner inside a bottle’s cap</strong> — creating an <strong>airtight, leak-proof, moisture-resistant, and tamper-evident seal</strong> without contact.</p>",
+      "specifications": {
+        "Category": "induction-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/online-induction-sealer-pa-2000-1.png",
+      "images": [
+        {
+          "url": "/images/products/online-induction-sealer-pa-2000-1.png",
+          "alt": "Induction Sealer (PA-2000)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Induction Sealer (PA-2000) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Induction Sealer (PA-2000) for efficient, airtight sealing. Perfect for packaging, this Induction Sealer (PA-2000) ensures tamper-evidence.",
+      "categorySlugs": [
+        "induction-sealer"
+      ]
+    },
+    {
+      "name": "Semi-automatic Carton Sealer (PA - F3025)",
+      "slug": "semi-automatic-carton-sealer-pa-f3025",
+      "sku": "PA-SEMI-AUTOM",
+      "modelCode": "PA - F3025",
+      "shortDesc": "A semi-automatic carton sealer like the PA-F3025 is used at the end of a packaging line to apply adhesive tape to the top and bottom flaps of corrugated cartons (boxes) after products have been packed inside. It speeds u",
+      "description": "<p>A <strong>semi-automatic carton sealer</strong> like the PA-F3025 is used at the <strong>end of a packaging line</strong> to apply adhesive tape to the <strong>top and bottom flaps of corrugated cartons (boxes)</strong> after products have been packed inside. It speeds up carton closure, improves consistency, and reduces manual labour compared with hand-taping.</p>",
+      "specifications": {
+        "Category": "carton-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/semi-automatic-carton-sealer-pa-f3025-1.png",
+      "images": [
+        {
+          "url": "/images/products/semi-automatic-carton-sealer-pa-f3025-1.png",
+          "alt": "Semi-automatic Carton Sealer (PA - F3025)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Semi-automatic Carton Sealer (PA - F3025) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Semi-automatic Carton Sealer (PA - F3025). Perfect for speeding up carton closure and reducing manual labor.",
+      "categorySlugs": [
+        "carton-machine"
+      ]
+    },
+    {
+      "name": "Mini Band Sealer (PA-B400)",
+      "slug": "mini-band-sealer-pa-b400",
+      "sku": "PA-MINI-BAND-",
+      "modelCode": "PA-B400",
+      "shortDesc": "A Mini Band Sealer is a continuous horizontal sealing machine designed to seal filled pouches and bags with a heat-activated sealing band. Small yet efficient, it’s ideal for businesses that need consistent, professional",
+      "description": "<p>A <strong>Mini Band Sealer</strong> is a <strong>continuous horizontal sealing machine</strong> designed to seal filled pouches and bags with a heat-activated sealing band. Small yet efficient, it’s ideal for businesses that need <strong>consistent, professional-quality seals</strong> but operate in limited space or have lower daily sealing volumes. It sits on a table or workbench and feeds pouches horizontally through a heated belt system that melts and bonds the pouch material.&nbsp;Mini Band Sealer (PA-B400)</p>",
+      "specifications": {
+        "Category": "sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 7999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/mini-band-sealer-pa-b400-1.png",
+      "images": [
+        {
+          "url": "/images/products/mini-band-sealer-pa-b400-1.png",
+          "alt": "Mini Band Sealer (PA-B400)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Mini Band Sealer (PA-B400) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Mini Band Sealer (PA-B400) for professional-quality seals in limited spaces. Ideal for small businesses, shop now!",
+      "categorySlugs": [
+        "sealer"
+      ]
+    },
+    {
+      "name": "Semi-automatic Ropp Capping Machine (PA-880/980)",
+      "slug": "semi-automatic-ropp-capping-machine-pa-880-980",
+      "sku": "PA-SEMI-AUTOM",
+      "modelCode": "PA-880/980",
+      "shortDesc": "A Semi-automatic ROPP Capping Machine is a packaging machine that applies Roll-On Pilfer Proof (ROPP) aluminum caps to bottles by threading and crimping the cap skirt around the bottle neck to form a tamper-evident, leak",
+      "description": "<p>A <strong>Semi-automatic ROPP Capping Machine</strong> is a packaging machine that applies <strong>Roll-On Pilfer Proof (ROPP) aluminum caps</strong> to bottles by <strong>threading and crimping the cap skirt around the bottle neck</strong> to form a <strong>tamper-evident, leak-proof closure</strong>. These are widely used in <strong>pharmaceuticals, food &amp; beverage, cosmetics, chemicals, agrochemicals, oils, and liquor industries</strong> where product integrity and pilfer evidence are critical.&nbsp;Semi-automatic Ropp Capping Machine (PA-880/980)</p>",
+      "specifications": {
+        "Category": "capping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/semi-automatic-ropp-capping-machine-pa-880-980-1.png",
+      "images": [
+        {
+          "url": "/images/products/semi-automatic-ropp-capping-machine-pa-880-980-1.png",
+          "alt": "Semi-automatic Ropp Capping Machine (PA-880/980)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Semi-automatic Ropp Capping Machine (PA-880/980) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover our Semi-automatic Ropp Capping Machine (PA-880/980) for tamper-evident, leak-proof closures in various industries. Shop now!",
+      "categorySlugs": [
+        "capping"
+      ]
+    },
+    {
+      "name": "Pneumatic Liquid Filler (Single Head)",
+      "slug": "pneumatic-liquid-filler-single-head",
+      "sku": "PA-PNEUMATIC-",
+      "modelCode": "Single Head",
+      "shortDesc": "A single-head pneumatic liquid filler is a semi-automatic liquid filling machine powered by compressed air . It uses a pneumatic piston or cylinder to draw liquid from a reservoir and dispense it through one nozzle into ",
+      "description": "<p>A <strong>single-head pneumatic liquid filler</strong> is a <strong>semi-automatic liquid filling machine powered by compressed air</strong>. It uses a <strong>pneumatic piston or cylinder</strong> to draw liquid from a reservoir and dispense it through <strong>one nozzle</strong> into bottles, jars, pouches, or containers. The pneumatic operation means <strong>no electrical motors at the filling head</strong>, increasing safety and reducing maintenance while offering consistent, repeatable filling results.</p>",
+      "specifications": {
+        "Category": "filler",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 45999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/pneumatic-liquid-filler-single-head-1.png",
+      "images": [
+        {
+          "url": "/images/products/pneumatic-liquid-filler-single-head-1.png",
+          "alt": "Pneumatic Liquid Filler (Single Head)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Pneumatic Liquid Filler (Single Head) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Pneumatic Liquid Filler (Single Head) for efficient, safe, and consistent filling. Ideal for bottles, jars, and more. Shop now!",
+      "categorySlugs": [
+        "filler"
+      ]
+    },
+    {
+      "name": "Manual Paste Filler (PA-03)",
+      "slug": "manual-paste-filler-pa-03",
+      "sku": "PA-MANUAL-PAS",
+      "modelCode": "PA-03",
+      "shortDesc": "A Manual Paste Filler like the PA-03 is a hand-operated filling machine designed to dispense viscous, semi-viscous, and paste-like products (e.g., creams, gels, sauces, honey, ointments, pastes, adhesive, lotions) into c",
+      "description": "<p>A <strong>Manual Paste Filler</strong> like the <strong>PA-03</strong> is a hand-operated filling machine designed to dispense <strong>viscous, semi-viscous, and paste-like products</strong> (e.g., creams, gels, sauces, honey, ointments, pastes, adhesive, lotions) into containers (jars, bottles, tubes, tubs). It’s ideal for <strong>small to medium-scale production</strong>, startups, lab use, and businesses that want precise portion control without electric or pneumatic systems.</p>",
+      "specifications": {
+        "Category": "filler",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 14999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/manual-paste-filler-pa-03-1.png",
+      "images": [
+        {
+          "url": "/images/products/manual-paste-filler-pa-03-1.png",
+          "alt": "Manual Paste Filler (PA-03)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Manual Paste Filler (PA-03) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Manual Paste Filler (PA-03) for precise filling of creams, gels, and more. Ideal for small businesses seeking efficiency. Explore now!",
+      "categorySlugs": [
+        "filler"
+      ]
+    },
+    {
+      "name": "Web Sealer (Indian Make)",
+      "slug": "web-sealer-indian-make",
+      "sku": "PA-WEB-SEALER",
+      "modelCode": "Indian Make",
+      "shortDesc": "Here are some Web Sealer (Indian Make) packaging machines you might consider — commonly used for bundling and shrink-wrapping products like bottles, cartons and multipacks before they go into a shrink tunnel: Packperfect",
+      "description": "<p>Here are some <strong>Web Sealer (Indian Make) packaging machines</strong> you might consider — commonly used for bundling and shrink-wrapping products like bottles, cartons and multipacks before they go into a shrink tunnel:&nbsp;Packperfect-Technology Integration in Modern BusinessesPackperfect is a leading innovator in the design, manufacturing, and supply of high- performance packaging machinery. With a commitment to excellence, we specialize in delivering cutting-edge solutions that enhance efficiency, precision, and sustainability in packaging processes.</p>",
+      "specifications": {
+        "Category": "automatic-l-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 299999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/web-sealer-indian-make-1.png",
+      "images": [
+        {
+          "url": "/images/products/web-sealer-indian-make-1.png",
+          "alt": "Web Sealer (Indian Make)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Web Sealer (Indian Make) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Explore our Web Sealer (Indian Make) packaging machines for efficient bundling and shrink-wrapping. Discover top Web Sealer (Indian Make) solutions today!",
+      "categorySlugs": [
+        "automatic-l-sealer"
+      ]
+    },
+    {
+      "name": "Pad Printing (PA -300c)",
+      "slug": "pad-printing-pa-300c",
+      "sku": "PA-PAD-PRINTI",
+      "modelCode": "PA -300c",
+      "shortDesc": "Pad printing is a specialized printing process that transfers a 2-D image onto 3-D or irregular surfaces — such as curves, angles, or textured objects — using a soft silicone pad that picks up ink from an etched plate (c",
+      "description": "<p><strong>Pad printing</strong> is a specialized printing <strong>process that transfers a 2-D image onto 3-D or irregular surfaces</strong> — such as curves, angles, or textured objects — using a <strong>soft silicone pad</strong> that picks up ink from an etched plate (cliché) and presses it onto the substrate.&nbsp;Pad Printing (PA -300c)</p>",
+      "specifications": {
+        "Category": "pad-printer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/pad-printing-pa-300c-1.png",
+      "images": [
+        {
+          "url": "/images/products/pad-printing-pa-300c-1.png",
+          "alt": "Pad Printing (PA -300c)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Pad Printing (PA -300c) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the advanced Pad Printing (PA -300c) for precise 3-D surface printing. Shop now for Pad Printing (PA -300c) at our online store!",
+      "categorySlugs": [
+        "pad-printer"
+      ]
+    },
+    {
+      "name": "Automatic Box Strapping (PA - B200)",
+      "slug": "automatic-box-strapping-pa-b200",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": "PA - B200",
+      "shortDesc": "A fully automatic box strapping machine like the PA - B200 is industrial packaging equipment that automatically feeds, tightens, seals, and cuts plastic strapping around boxes or packages without manual intervention. The",
+      "description": "<p>A <strong>fully automatic box strapping machine</strong> like the PA - B200 is industrial packaging equipment that <strong>automatically feeds, tightens, seals, and cuts plastic strapping around boxes or packages</strong> without manual intervention. These machines are ideal for high-volume packaging lines where speed, consistency, and reduced labor are priorities.&nbsp;Automatic Box Strapping (PA - B200)</p>",
+      "specifications": {
+        "Category": "box-strapping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 234999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-box-strapping-pa-b200-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-box-strapping-pa-b200-1.png",
+          "alt": "Automatic Box Strapping (PA - B200)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic Box Strapping (PA - B200) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Automatic Box Strapping (PA - B200) for efficient packaging. Ideal for high-volume lines, this machine ensures speed and consistency.",
+      "categorySlugs": [
+        "box-strapping"
+      ]
+    },
+    {
+      "name": "Pneumatic Paste Filler (PA - 02)",
+      "slug": "pneumatic-paste-filler-pa-02",
+      "sku": "PA-PNEUMATIC-",
+      "modelCode": "PA - 02",
+      "shortDesc": "A pneumatic paste filler is a semi-automatic filling machine powered by compressed air that dispenses paste-like products (like creams, gels, sauces, honey, lotions, adhesives) into containers such as jars, tubs, bottles",
+      "description": "<p>A <strong>pneumatic paste filler</strong> is a <strong>semi-automatic filling machine powered by compressed air</strong> that dispenses <strong>paste-like products</strong> (like creams, gels, sauces, honey, lotions, adhesives) into containers such as jars, tubs, bottles, or tubes using a <strong>single filling nozzle</strong>. It’s widely used where product viscosity is <strong>too thick for standard liquid fillers</strong> but where full automation isn’t necessary.&nbsp;Pneumatic Paste Filler (PA - 02)</p>",
+      "specifications": {
+        "Category": "filler",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/pneumatic-paste-filler-pa-02-1.png",
+      "images": [
+        {
+          "url": "/images/products/pneumatic-paste-filler-pa-02-1.png",
+          "alt": "Pneumatic Paste Filler (PA - 02)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Pneumatic Paste Filler (PA - 02) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficient Pneumatic Paste Filler (PA - 02) for semi-automatic filling of thick products. Perfect for your online store needs today!",
+      "categorySlugs": [
+        "filler"
+      ]
+    },
+    {
+      "name": "Semi-auto Carton Sealer (PA-F6050)",
+      "slug": "semi-auto-carton-sealer-pa-f6050",
+      "sku": "PA-SEMI-AUTO-",
+      "modelCode": "PA-F6050",
+      "shortDesc": "Examples of similar machines: OM 240 W Semi‑Auto Carton Sealer FXA6050N , FXA‑6050 Semi Automatic Carton Sealer, 25 CPM , FXA‑6050 Semi Automatic Carton Sealer , Sonic Semi‑Automatic Carton Taping Machine , Semi Automati",
+      "description": "<p><strong>Examples of similar machines:</strong><br><strong>OM 240 W Semi‑Auto Carton Sealer FXA6050N</strong>, <strong>FXA‑6050 Semi Automatic Carton Sealer, 25 CPM</strong>, <strong>FXA‑6050 Semi Automatic Carton Sealer</strong>, <strong>Sonic Semi‑Automatic Carton Taping Machine</strong>, <strong>Semi Automatic Carton Sealer Max Sealing Size 500 x 600mm</strong> — these represent machines in the same class with varying features and price points.&nbsp;Semi-auto Carton Sealer (PA-F6050)</p>",
+      "specifications": {
+        "Category": "carton-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 60000,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/semi-auto-carton-sealer-pa-f6050-1.png",
+      "images": [
+        {
+          "url": "/images/products/semi-auto-carton-sealer-pa-f6050-1.png",
+          "alt": "Semi-auto Carton Sealer (PA-F6050)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Semi-auto Carton Sealer (PA-F6050) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Semi-auto Carton Sealer (PA-F6050) at our Online Store. Compare with similar models and find the perfect fit!",
+      "categorySlugs": [
+        "carton-machine"
+      ]
+    },
+    {
+      "name": "Tabletop Corner Labelling Machine",
+      "slug": "tabletop-corner-labelling-machine",
+      "sku": "PA-TABLETOP-C",
+      "modelCode": null,
+      "shortDesc": "A Tabletop Corner Labelling Machine is a compact, semi-automatic labelling machine designed to apply labels on the corner or edge of cartons and boxes . It is mainly used for tamper-evident and sealing labels on secondar",
+      "description": "<p>A <strong>Tabletop Corner Labelling Machine</strong> is a compact, semi-automatic labelling machine designed to apply labels on the <strong>corner or edge of cartons and boxes</strong>. It is mainly used for <strong>tamper-evident and sealing labels</strong> on secondary packs.</p><p>The operator places the box or carton manually on the tabletop platform and positions it against the guide. On start command, the machine automatically dispenses and applies the label across the carton corner, covering two adjacent faces in a single operation.</p>",
+      "specifications": {
+        "Category": "labelling",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 64999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/tabletop-corner-labelling-machine-1.png",
+      "images": [
+        {
+          "url": "/images/products/tabletop-corner-labelling-machine-1.png",
+          "alt": "Tabletop Corner Labelling Machine",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Tabletop Corner Labelling Machine | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of our Tabletop Corner Labelling Machine. Perfect for tamper-evident labels, this compact solution simplifies your labelling needs.",
+      "categorySlugs": [
+        "labelling"
+      ]
+    },
+    {
+      "name": "Shrink Chamber-indian Make",
+      "slug": "shrink-chamber-indian-make",
+      "sku": "PA-SHRINK-CHA",
+      "modelCode": null,
+      "shortDesc": "Shrink chamber machines are packaging units that combine sealing and heat shrinking in a single process — film is wrapped around a product, then heat is applied inside a chamber to shrink the film tightly to the product ",
+      "description": "<p><strong>Shrink chamber machines</strong> are packaging units that combine <strong>sealing and heat shrinking</strong> in a single process — film is wrapped around a product, then heat is applied inside a chamber to shrink the film tightly to the product shape. They are widely used in <strong>boxes, cartons, bottles, cosmetics, food products, books, electronics, gifts, and retail packaging&nbsp;Shrink Chamber-indian Make</strong></p>",
+      "specifications": {
+        "Category": "shrink-tunnel",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/shrink-chamber-indian-make-1.png",
+      "images": [
+        {
+          "url": "/images/products/shrink-chamber-indian-make-1.png",
+          "alt": "Shrink Chamber-indian Make",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Shrink Chamber-indian Make | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of Shrink Chamber-indian Make. Perfect for packaging boxes, bottles, and more. Explore Shrink Chamber-indian Make now!",
+      "categorySlugs": [
+        "shrink-tunnel"
+      ]
+    },
+    {
+      "name": "Pneumatic Paste Filler (Double Nozzel)",
+      "slug": "pneumatic-paste-filler-double-nozzel",
+      "sku": "PA-PNEUMATIC-",
+      "modelCode": "Double Nozzel",
+      "shortDesc": "A pneumatic paste filling machine (double head/nozzle) is a semi-automatic piston-type filler powered by compressed air , designed to precisely dispense viscous and semi-viscous products into containers like bottles, jar",
+      "description": "<p>A <strong>pneumatic paste filling machine (double head/nozzle)</strong> is a <strong>semi-automatic piston-type filler powered by compressed air</strong>, designed to precisely dispense <strong>viscous and semi-viscous products</strong> into containers like bottles, jars, tubes, buckets, and tubs. Pneumatic operation ensures consistent, smooth filling and is particularly suitable for food-grade, cosmetic, pharmaceutical, and chemical applications.</p><p>Pneumatic Paste Filler (Double Nozzel)</p>",
+      "specifications": {
+        "Category": "filler",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 79999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/pneumatic-paste-filler-double-nozzel-1.png",
+      "images": [
+        {
+          "url": "/images/products/pneumatic-paste-filler-double-nozzel-1.png",
+          "alt": "Pneumatic Paste Filler (Double Nozzel)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Pneumatic Paste Filler (Double Nozzel) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of our Pneumatic Paste Filler (Double Nozzel). Ideal for precise, smooth filling in various industries. Shop now!",
+      "categorySlugs": [
+        "filler"
+      ]
+    },
+    {
+      "name": "Automatic Labelling (PA-130)",
+      "slug": "automatic-labelling-pa-130",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": "PA-130",
+      "shortDesc": "A dedicated automatic labeling machine designed for industrial use. It typically features a conveyor-integrated system that applies self-adhesive labels automatically onto products as they pass through the machine. Autom",
+      "description": "<p>A dedicated <strong>automatic labeling machine</strong> designed for industrial use. It typically features a conveyor-integrated system that applies self-adhesive labels automatically onto products as they pass through the machine. Automatic labeling greatly boosts efficiency and consistency compared with manual labeling.&nbsp;&nbsp;Automatic Labelling (PA-130)</p><p>A higher-end automatic sticker labeling system suitable for packaging lines where products (bottles, boxes, jars) require professional adhesive labels. Commonly used in food, beverage, cosmetic, and pharmaceutical industries.</p>",
+      "specifications": {
+        "Category": "labelling",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 249999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-labelling-pa-130-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-labelling-pa-130-1.png",
+          "alt": "Automatic Labelling (PA-130)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic Labelling (PA-130) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of Automatic Labelling (PA-130) in industrial settings. Enhance your packaging line with Automatic Labelling (PA-130) today!",
+      "categorySlugs": [
+        "labelling"
+      ]
+    },
+    {
+      "name": "Stretch Wrapping (PA - 800)",
+      "slug": "stretch-wrapping-pa-800",
+      "sku": "PA-STRETCH-WR",
+      "modelCode": "PA - 800",
+      "shortDesc": "A stretch wrapping machine (PA-800-class) is a packaging machine that uses stretch film (elastic plastic wrap) to encase products, cartons, or pallets so they are tightly bound, dust-proof, moisture-resistant, and stable",
+      "description": "<p>A <strong>stretch wrapping machine</strong> (PA-800-class) is a packaging machine that uses <strong>stretch film (elastic plastic wrap)</strong> to encase products, cartons, or pallets so they are <strong>tightly bound, dust-proof, moisture-resistant, and stable</strong> for transport and storage. Stretch film is usually made from <strong>linear low-density polyethylene (LLDPE)</strong> — a highly stretchable material that clings around loads and holds them together securely.</p>",
+      "specifications": {
+        "Category": "wrapping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/stretch-wrapping-pa-800-1.png",
+      "images": [
+        {
+          "url": "/images/products/stretch-wrapping-pa-800-1.png",
+          "alt": "Stretch Wrapping (PA - 800)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Stretch Wrapping (PA - 800) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Stretch Wrapping (PA - 800) machine for secure, dust-proof packaging. Perfect for stable transport and storage. Visit now!",
+      "categorySlugs": [
+        "wrapping"
+      ]
+    },
+    {
+      "name": "Pad Printer",
+      "slug": "pad-printer",
+      "sku": "PA-PAD-PRINTE",
+      "modelCode": null,
+      "shortDesc": "A Pad Printer is a precision printing machine used to print logos, symbols, text and markings on irregular, curved or uneven surfaces. It is widely used in pharmaceutical, cosmetic, electronics, plastic and FMCG industri",
+      "description": "<p>A <strong>Pad Printer</strong> is a precision printing machine used to print logos, symbols, text and markings on irregular, curved or uneven surfaces. It is widely used in <strong>pharmaceutical, cosmetic, electronics, plastic and FMCG industries</strong>.</p><p>The image is etched on a printing plate (cliché). Ink fills the etched image and a soft silicone pad picks up the ink from the plate and transfers it onto the product surface. The flexible pad allows accurate printing even on curved and complex shapes.</p>",
+      "specifications": {
+        "Category": "inkjet-printer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/pad-printer-1.png",
+      "images": [
+        {
+          "url": "/images/products/pad-printer-1.png",
+          "alt": "Pad Printer",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Pad Printer | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover precision printing with our Pad Printer. Ideal for logos, symbols, and text on any surface. Explore our Pad Printer for versatile applications.",
+      "categorySlugs": [
+        "inkjet-printer"
+      ]
+    },
+    {
+      "name": "Pneumatic Paste Filler (Single Head/nozzel)",
+      "slug": "pneumatic-paste-filler-single-head-nozzel",
+      "sku": "PA-PNEUMATIC-",
+      "modelCode": "Single Head/nozzel",
+      "shortDesc": "A single head (nozzle) pneumatic paste filling machine is a semi-automatic device that uses compressed air to drive a piston or diaphragm system to dispense paste-like products into bottles, jars, tubes, tubs, or contain",
+      "description": "<p>A <strong>single head (nozzle) pneumatic paste filling machine</strong> is a semi-automatic device that uses <strong>compressed air</strong> to drive a piston or diaphragm system to <strong>dispense paste-like products</strong> into bottles, jars, tubes, tubs, or containers through <strong>one nozzle</strong>. The pneumatic system offers <strong>smooth, controlled motion</strong> and accurate dosing — especially useful for products that are <strong>too thick for traditional liquid fillers</strong>.&nbsp;Pneumatic Paste Filler (Single Head/nozzel)</p><p>Unlike electric piston fillers, pneumatic machines are powered by <strong>compressed air</strong>, making them safer in wet or flammable environments and easier to maintain (no motor wear at the filling head). These machines are particularly suited to <strong>food, cosmetics, pharmaceutical, chemical, and adhesive pastes</strong>.</p>",
+      "specifications": {
+        "Category": "filler",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 49999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/pneumatic-paste-filler-single-head-nozzel-1.png",
+      "images": [
+        {
+          "url": "/images/products/pneumatic-paste-filler-single-head-nozzel-1.png",
+          "alt": "Pneumatic Paste Filler (Single Head/nozzel)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Pneumatic Paste Filler (Single Head/nozzel)",
+      "seoDescription": "A single head (nozzle) pneumatic paste filling machine is a semi-automatic device that uses compressed air to drive a piston or diaphragm system to dispense paste-like products into bottles, jars, tubes, tubs, or contain",
+      "categorySlugs": [
+        "filler"
+      ]
+    },
+    {
+      "name": "Paging Conveyor (PA-FA300)",
+      "slug": "paging-conveyor-pa-fa300",
+      "sku": "PA-PAGING-CON",
+      "modelCode": "PA-FA300",
+      "shortDesc": "SGCE FA‑300 Stacker Conveyor (similar to PA-FA300) is an example of an automatic paging/conveyor machine used in automated packaging and coding lines — especially when products, bags, pouches, labels, cards, or cartons m",
+      "description": "<p><strong>SGCE FA‑300 Stacker Conveyor</strong> (similar to PA-FA300) is an example of an <strong>automatic paging/conveyor machine</strong> used in automated packaging and coding lines — especially when products, bags, pouches, labels, cards, or cartons must be <strong>separated, single-filed, and conveyed</strong> for further processing like coding, printing, labeling, or inspection.</p>",
+      "specifications": {
+        "Category": "conveyor",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/paging-conveyor-pa-fa300-1.png",
+      "images": [
+        {
+          "url": "/images/products/paging-conveyor-pa-fa300-1.png",
+          "alt": "Paging Conveyor (PA-FA300)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Paging Conveyor (PA-FA300) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Paging Conveyor (PA-FA300) in your automated packaging line. Optimize with the Paging Conveyor (PA-FA300) today!",
+      "categorySlugs": [
+        "conveyor"
+      ]
+    },
+    {
+      "name": "Conveyor 1.5M (PA - 300mm)",
+      "slug": "conveyor-1-5m-pa-300mm",
+      "sku": "PA-CONVEYOR-1",
+      "modelCode": "PA - 300mm",
+      "shortDesc": "A 1.5 m long, 300 mm wide conveyor is a belt or roller conveyor used for horizontal material handling in packaging lines. These conveyors move products from one process to another — e.g., feeding products into labelers, ",
+      "description": "<p>A <strong>1.5 m long, 300 mm wide conveyor</strong> is a <strong>belt or roller conveyor</strong> used for <strong>horizontal material handling</strong> in packaging lines. These conveyors move products from one process to another — e.g., feeding products into <strong>labelers, inkjet coders, printers, or packaging machines</strong> — reducing manual handling and speeding production.&nbsp;Conveyor 1.5M (PA - 300mm)</p>",
+      "specifications": {
+        "Category": "conveyor",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/conveyor-1-5m-pa-300mm-1.png",
+      "images": [
+        {
+          "url": "/images/products/conveyor-1-5m-pa-300mm-1.png",
+          "alt": "Conveyor 1.5M (PA - 300mm)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Conveyor 1.5M (PA - 300mm) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of Conveyor 1.5M (PA - 300mm) for your packaging line. Enhance productivity with Conveyor 1.5M (PA - 300mm) today!",
+      "categorySlugs": [
+        "conveyor"
+      ]
+    },
+    {
+      "name": "Semi-auto Ribbon Printer (PA - HP 241 B)",
+      "slug": "semi-auto-ribbon-printer-pa-hp-241-b",
+      "sku": "PA-SEMI-AUTO-",
+      "modelCode": "PA - HP 241 B",
+      "shortDesc": "",
+      "description": "<p>Semi-auto Ribbon Printer (PA - HP 241 B)</p>",
+      "specifications": {
+        "Category": "inkjet-printer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/semi-auto-ribbon-printer-pa-hp-241-b-1.png",
+      "images": [
+        {
+          "url": "/images/products/semi-auto-ribbon-printer-pa-hp-241-b-1.png",
+          "alt": "Semi-auto Ribbon Printer (PA - HP 241 B)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Semi-auto Ribbon Printer (PA - HP 241 B)",
+      "seoDescription": "",
+      "categorySlugs": [
+        "inkjet-printer"
+      ]
+    },
+    {
+      "name": "Automatic L Sealer (PA-5545)",
+      "slug": "automatic-l-sealer-pa-5545",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": "PA-5545",
+      "shortDesc": "An Automatic L Sealer is a fully automatic shrink packaging machine that uses heat to cut and seal shrink film in an “L”-shaped pattern around products . The basic process Automatic L Sealer (PA-5545)",
+      "description": "<p>An <strong>Automatic L Sealer</strong> is a <strong>fully automatic shrink packaging machine</strong> that uses heat to <strong>cut and seal shrink film in an “L”-shaped pattern around products</strong>. The basic process&nbsp;Automatic L Sealer (PA-5545)</p>",
+      "specifications": {
+        "Category": "automatic-l-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 529999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-l-sealer-pa-5545-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-l-sealer-pa-5545-1.png",
+          "alt": "Automatic L Sealer (PA-5545)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic L Sealer (PA-5545) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Automatic L Sealer (PA-5545) for efficient packaging. This Automatic L Sealer (PA-5545) is ideal for seamless shrink wrapping.",
+      "categorySlugs": [
+        "automatic-l-sealer"
+      ]
+    },
+    {
+      "name": "Carton Tapping Machine PA -H6050 (2 & 3 INCH TAPE)",
+      "slug": "carton-tapping-machine-pa-h6050-2-3-inch-tape",
+      "sku": "PA-CARTON-TAP",
+      "modelCode": "2 & 3 INCH TAPE",
+      "shortDesc": "A semi-automatic carton taping machine like the PA-H6050 is designed to automatically apply adhesive tape to both the top and bottom seams of corrugated cartons . This type of machine significantly speeds up carton seali",
+      "description": "<p>A <strong>semi-automatic carton taping machine</strong> like the <strong>PA-H6050</strong> is designed to <strong>automatically apply adhesive tape</strong> to both the <strong>top and bottom seams of corrugated cartons</strong>. This type of machine significantly speeds up carton sealing compared with manual taping and ensures <strong>consistent, professional-quality seals</strong>. It’s commonly used in <strong>warehouses, factories, logistics centers, and e-commerce packing lines</strong>.&nbsp;Carton Tapping Machine PA -H6050 (2 &amp; 3 INCH TAPE)</p>",
+      "specifications": {
+        "Category": "carton-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 79999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/carton-tapping-machine-pa-h6050-2-3-inch-tape-1.png",
+      "images": [
+        {
+          "url": "/images/products/carton-tapping-machine-pa-h6050-2-3-inch-tape-1.png",
+          "alt": "Carton Tapping Machine PA -H6050 (2 & 3 INCH TAPE)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Carton Tapping Machine PA -H6050 (2 & 3 INCH TAPE) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of the Carton Tapping Machine PA -H6050 (2 & 3 INCH TAPE). Perfect for warehouses, it ensures quick, quality seals.",
+      "categorySlugs": [
+        "carton-machine"
+      ]
+    },
+    {
+      "name": "Wrapping",
+      "slug": "wrapping",
+      "sku": "PA-WRAPPING",
+      "modelCode": null,
+      "shortDesc": "A Wrapping Machine is used to wrap products, cartons or bundles with stretch film or shrink film to protect them from dust, moisture and damage during storage and transportation. It ensures neat, tight and secure wrappin",
+      "description": "<p>A <strong>Wrapping Machine</strong> is used to wrap products, cartons or bundles with stretch film or shrink film to protect them from dust, moisture and damage during storage and transportation. It ensures neat, tight and secure wrapping while improving packing speed and consistency.</p><p>Wrapping machines are widely used in <strong>pharmaceutical, food &amp; beverage, cosmetic, chemical and logistics industries</strong>.</p>",
+      "specifications": {
+        "Category": "wrapping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/wrapping-1.png",
+      "images": [
+        {
+          "url": "/images/products/wrapping-1.png",
+          "alt": "Wrapping",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Wrapping | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover top-quality Wrapping Machines for secure and efficient packaging. Enhance your business with our Wrapping solutions for all industries.",
+      "categorySlugs": [
+        "wrapping"
+      ]
+    },
+    {
+      "name": "Household Vaccum (PA - 300A)",
+      "slug": "household-vaccum-pa-300a",
+      "sku": "PA-HOUSEHOLD-",
+      "modelCode": "PA - 300A",
+      "shortDesc": "A household vacuum sealer like the PA-300A (often sold under the model DZ-300A ) is a compact, user-friendly vacuum packaging machine that removes air from specially designed bags and then heat-seals them airtight . This",
+      "description": "<p>A <strong>household vacuum sealer</strong> like the <strong>PA-300A</strong> (often sold under the model <strong>DZ-300A</strong>) is a <strong>compact, user-friendly vacuum packaging machine</strong> that <strong>removes air from specially designed bags</strong> and then <strong>heat-seals them airtight</strong>. This helps <strong>extend shelf life, reduce food spoilage, and protect items from moisture, oxidation, and dust&nbsp;Household Vaccum (PA - 300A)</strong></p>",
+      "specifications": {
+        "Category": "vaccum",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 7999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/household-vaccum-pa-300a-1.png",
+      "images": [
+        {
+          "url": "/images/products/household-vaccum-pa-300a-1.png",
+          "alt": "Household Vaccum (PA - 300A)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Household Vaccum (PA - 300A) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Household Vaccum (PA - 300A) for extending shelf life and reducing spoilage. Shop now for the Household Vaccum (PA - 300A)!",
+      "categorySlugs": [
+        "vaccum"
+      ]
+    },
+    {
+      "name": "Pneumatic Stretch Wrapping (PA - 800S)",
+      "slug": "pneumatic-stretch-wrapping-pa-800s",
+      "sku": "PA-PNEUMATIC-",
+      "modelCode": "PA - 800S",
+      "shortDesc": "Pneumatic stretch wrapping machines — such as models in the PA-800S class — are semi-automatic packaging systems used to securely wrap goods with stretch film using pneumatic (compressed-air) assistance . They’re ideal f",
+      "description": "<p><strong>Pneumatic stretch wrapping machines</strong> — such as models in the <strong>PA-800S class</strong> — are semi-automatic packaging systems used to <strong>securely wrap goods with stretch film</strong> using <strong>pneumatic (compressed-air) assistance</strong>. They’re ideal for packaging boxes, cartons, and grouped products for <strong>storage and transportation</strong>, improving load stability, protection, and presentation.</p>",
+      "specifications": {
+        "Category": "wrapping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/pneumatic-stretch-wrapping-pa-800s-1.png",
+      "images": [
+        {
+          "url": "/images/products/pneumatic-stretch-wrapping-pa-800s-1.png",
+          "alt": "Pneumatic Stretch Wrapping (PA - 800S)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Pneumatic Stretch Wrapping (PA - 800S) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Pneumatic Stretch Wrapping (PA - 800S) for secure packaging. Ideal for boxes and cartons, this system enhances protection and stability.",
+      "categorySlugs": [
+        "wrapping"
+      ]
+    },
+    {
+      "name": "Flowwrap",
+      "slug": "flowwrap",
+      "sku": "PA-FLOWWRAP",
+      "modelCode": null,
+      "shortDesc": "A Flow Wrap Machine (also called a Horizontal Flow Wrapper / HFFS machine ) is an automatic packaging machine used to wrap individual or multiple products in a continuous flow of packaging film and seal them in a pillow-",
+      "description": "<p>A <strong>Flow Wrap Machine</strong> (also called a <strong>Horizontal Flow Wrapper / HFFS machine</strong>) is an automatic packaging machine used to wrap individual or multiple products in a continuous flow of packaging film and seal them in a pillow-type pack. It is widely used in <strong>food, pharmaceutical, cosmetic and FMCG industries</strong>.&nbsp;Flowwrap</p><p>Products are fed automatically onto the in-feed conveyor. The packaging film is formed around the product in a tube shape, and continuous longitudinal sealing is done. End sealing jaws then create the transverse seals and cut the packs to the required length.&nbsp;</p>",
+      "specifications": {
+        "Category": "wrapping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/flowwrap-1.png",
+      "images": [
+        {
+          "url": "/images/products/flowwrap-1.png",
+          "alt": "Flowwrap",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Flowwrap | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover our Flowwrap machines for efficient packaging. Perfect for food, pharmaceutical, and cosmetic industries. Explore Flowwrap today!",
+      "categorySlugs": [
+        "wrapping"
+      ]
+    },
+    {
+      "name": "Band Sealer Vertical MS (PA-B900)",
+      "slug": "band-sealer-vertical-ms-pa-b900",
+      "sku": "PA-BAND-SEALE",
+      "modelCode": "PA-B900",
+      "shortDesc": "A Vertical Band Sealer with MS (Mild Steel) body is a continuous thermal sealing machine that seals filled bags and pouches in an upright (vertical) orientation . It uses heated conveyor belts (PTFE/Teflon coated) that g",
+      "description": "<p>A <strong>Vertical Band Sealer with MS (Mild Steel) body</strong> is a <strong>continuous thermal sealing machine</strong> that seals filled bags and pouches <strong>in an upright (vertical) orientation</strong>. It uses heated conveyor belts (PTFE/Teflon coated) that grip the top of the pouch and pass it through a heated sealing zone to fuse the edges. These machines are designed for <strong>medium to high throughput</strong> packaging where products are easier to fill in upright bags without spillage&nbsp;Band Sealer Vertical MS (PA-B900)</p>",
+      "specifications": {
+        "Category": "sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 14999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/band-sealer-vertical-ms-pa-b900-1.png",
+      "images": [
+        {
+          "url": "/images/products/band-sealer-vertical-ms-pa-b900-1.png",
+          "alt": "Band Sealer Vertical MS (PA-B900)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Band Sealer Vertical MS (PA-B900) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficient Band Sealer Vertical MS (PA-B900) for seamless, upright bag sealing. Perfect for medium to high throughput packaging.",
+      "categorySlugs": [
+        "sealer"
+      ]
+    },
+    {
+      "name": "Shrink Tunnel (PA-4535)",
+      "slug": "shrink-tunnel-pa-4535",
+      "sku": "PA-SHRINK-TUN",
+      "modelCode": "PA-4535",
+      "shortDesc": "A shrink tunnel is a type of heat shrink packaging machine that applies controlled hot air to shrink film tightly around a product that has already been wrapped in shrink film (like PVC, POF, or PP). The machine uses a h",
+      "description": "<p>A <strong>shrink tunnel</strong> is a type of <strong>heat shrink packaging machine</strong> that <strong>applies controlled hot air to shrink film tightly around a product</strong> that has already been wrapped in shrink film (like PVC, POF, or PP). The machine uses a <strong>heated tunnel chamber and conveyor system</strong> to produce a <strong>secure, neat, and professional-looking shrink wrap</strong> for products of various shapes and sizes.&nbsp;Shrink Tunnel (PA-4535)</p>",
+      "specifications": {
+        "Category": "shrink-tunnel",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/shrink-tunnel-pa-4535-1.png",
+      "images": [
+        {
+          "url": "/images/products/shrink-tunnel-pa-4535-1.png",
+          "alt": "Shrink Tunnel (PA-4535)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Shrink Tunnel (PA-4535) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Explore the Shrink Tunnel (PA-4535) for professional packaging. Our online store offers the Shrink Tunnel (PA-4535) for secure, neat wraps.",
+      "categorySlugs": [
+        "shrink-tunnel"
+      ]
+    },
+    {
+      "name": "Carton Machine",
+      "slug": "carton-machine",
+      "sku": "PA-CARTON-MAC",
+      "modelCode": null,
+      "shortDesc": "A Carton Sealing Machine is used to automatically seal the top and/or bottom flaps of corrugated cartons using self-adhesive tape, ensuring strong, uniform and tamper-proof carton closure. It improves packing speed, redu",
+      "description": "<p>A <strong>Carton Sealing Machine</strong> is used to automatically seal the top and/or bottom flaps of corrugated cartons using self-adhesive tape, ensuring strong, uniform and tamper-proof carton closure. It improves packing speed, reduces manual labour and provides consistent sealing quality.</p><p>This machine is widely used in <strong>pharmaceutical, food &amp; beverage, cosmetics, chemical and logistics industries</strong> for final packaging before storage and dispatch.</p>",
+      "specifications": {
+        "Category": "carton-machine",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/carton-machine-1.png",
+      "images": [
+        {
+          "url": "/images/products/carton-machine-1.png",
+          "alt": "Carton Machine",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Carton Machine | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of our Carton Machine! Perfect for sealing cartons with precision, our Carton Machine boosts speed and ensures quality.",
+      "categorySlugs": [
+        "carton-machine"
+      ]
+    },
+    {
+      "name": "Manual Induction Sealer (PA - 200)",
+      "slug": "manual-induction-sealer-pa-200",
+      "sku": "PA-MANUAL-IND",
+      "modelCode": "PA - 200",
+      "shortDesc": "Manual induction sealers like the PA-200 are hand-operated induction cap sealers that use electromagnetic induction technology to create leak-proof, tamper-evident foil seals on containers (typically plastic or glass bot",
+      "description": "<p><strong>Manual induction sealers</strong> like the <strong>PA-200</strong> are <strong>hand-operated induction cap sealers</strong> that use <strong>electromagnetic induction technology</strong> to create leak-proof, tamper-evident <strong>foil seals on containers</strong> (typically plastic or glass bottles) — ideal for <strong>small to medium packaging needs</strong> such as lab-scale work, startups, or offline sealing in production areas.</p>",
+      "specifications": {
+        "Category": "induction-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 6999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/manual-induction-sealer-pa-200-1.png",
+      "images": [
+        {
+          "url": "/images/products/manual-induction-sealer-pa-200-1.png",
+          "alt": "Manual Induction Sealer (PA - 200)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Manual Induction Sealer (PA - 200) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Manual Induction Sealer (PA - 200) for leak-proof, tamper-evident seals. Perfect for lab-scale work and small to medium packaging needs.",
+      "categorySlugs": [
+        "induction-sealer"
+      ]
+    },
+    {
+      "name": "Electric Liquid Filling Machine PA-L130 (Single Head)",
+      "slug": "electric-liquid-filling-machine-pa-l130-single-head",
+      "sku": "PA-ELECTRIC-L",
+      "modelCode": "Single Head",
+      "shortDesc": "An Electric Single-Head Liquid Filling Machine (PA-L130 / LT-130 class) is a semi-automatic filler that uses an electric pump or drive to dispense precise volumes of liquid into bottles, jars, cans and other containers t",
+      "description": "<p>An <strong>Electric Single-Head Liquid Filling Machine (PA-L130 / LT-130 class)</strong> is a <strong>semi-automatic filler</strong> that uses an electric pump or drive to dispense <strong>precise volumes of liquid</strong> into bottles, jars, cans and other containers through <strong>one filling nozzle</strong>. It’s designed for <strong>low to medium production volumes</strong> where accuracy and speed matter more than fully automatic high-speed systems.</p>",
+      "specifications": {
+        "Category": "filler",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 9999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/electric-liquid-filling-machine-pa-l130-single-head-1.png",
+      "images": [
+        {
+          "url": "/images/products/electric-liquid-filling-machine-pa-l130-single-head-1.png",
+          "alt": "Electric Liquid Filling Machine PA-L130 (Single Head)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Electric Liquid Filling Machine PA-L130 (Single Head) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Electric Liquid Filling Machine PA-L130 (Single Head) for precise, efficient filling. Ideal for low to medium production needs.",
+      "categorySlugs": [
+        "filler"
+      ]
+    },
+    {
+      "name": "Conveyor",
+      "slug": "conveyor",
+      "sku": "PA-CONVEYOR",
+      "modelCode": null,
+      "shortDesc": "A Conveyor is a material handling system used to automatically transfer products from one machine to another in a continuous production or packaging line. It is an essential part of automatic lines such as filler, sealer",
+      "description": "<p>A <strong>Conveyor</strong> is a material handling system used to automatically transfer products from one machine to another in a continuous production or packaging line. It is an essential part of automatic lines such as <strong>filler, sealer, inkjet printer, labelling machine and shrink tunnel</strong>.</p><p>Products are placed on a moving belt or roller surface and are continuously transported at a controlled speed between different stations of the production line.</p>",
+      "specifications": {
+        "Category": "conveyor",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/conveyor-1.png",
+      "images": [
+        {
+          "url": "/images/products/conveyor-1.png",
+          "alt": "Conveyor",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Conveyor | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the perfect Conveyor for seamless material handling. Our Conveyor systems ensure efficient product transfer in automated production lines.",
+      "categorySlugs": [
+        "conveyor"
+      ]
+    },
+    {
+      "name": "Automatic Box Strapping (PA - B150)",
+      "slug": "automatic-box-strapping-pa-b150",
+      "sku": "PA-AUTOMATIC-",
+      "modelCode": "PA - B150",
+      "shortDesc": "An automatic box strapping machine is industrial equipment that automatically feeds, tightens, seals, and cuts plastic strapping (usually polypropylene, PP) around cartons, boxes, pallets or bundles. These machines are w",
+      "description": "<p>An <strong>automatic box strapping machine</strong> is industrial equipment that <strong>automatically feeds, tightens, seals, and cuts plastic strapping (usually polypropylene, PP)</strong> around cartons, boxes, pallets or bundles. These machines are widely used in warehouses, manufacturing, logistics, distribution, e-commerce and other high-volume packaging environments for secure, consistent package bundling with minimal manual labor.&nbsp;Automatic Box Strapping (PA - B150)</p>",
+      "specifications": {
+        "Category": "box-strapping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 209999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/automatic-box-strapping-pa-b150-1.png",
+      "images": [
+        {
+          "url": "/images/products/automatic-box-strapping-pa-b150-1.png",
+          "alt": "Automatic Box Strapping (PA - B150)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Automatic Box Strapping (PA - B150) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Automatic Box Strapping (PA - B150) for efficient packaging. This industrial machine ensures secure strapping with minimal effort.",
+      "categorySlugs": [
+        "box-strapping"
+      ]
+    },
+    {
+      "name": "Inkjet Printer",
+      "slug": "inkjet-printer",
+      "sku": "PA-INKJET-PRI",
+      "modelCode": null,
+      "shortDesc": "An Inkjet Printer is an automatic non-contact marking and coding machine used on production lines to print variable information directly on products or packaging. It is widely used in pharma, food, beverage, cosmetic and",
+      "description": "<p>An <strong>Inkjet Printer</strong> is an automatic non-contact marking and coding machine used on production lines to print variable information directly on products or packaging. It is widely used in <strong>pharma, food, beverage, cosmetic and FMCG industries</strong> for date, batch and traceability printing.</p><p>The printer sprays microscopic ink droplets through a print head onto the moving product without touching the surface. The message is created electronically and synchronized with the conveyor or packaging machine for accurate printing.</p>",
+      "specifications": {
+        "Category": "inkjet-printer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/inkjet-printer-1.png",
+      "images": [
+        {
+          "url": "/images/products/inkjet-printer-1.png",
+          "alt": "Inkjet Printer",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Inkjet Printer | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the versatile Inkjet Printer for precise coding in pharma, food, and FMCG industries. Shop our Inkjet Printer for efficient non-contact printing.",
+      "categorySlugs": [
+        "inkjet-printer"
+      ]
+    },
+    {
+      "name": "Manual Hand Sealer (PA-200/300/400)",
+      "slug": "manual-hand-sealer-pa-200-300-400",
+      "sku": "PA-MANUAL-HAN",
+      "modelCode": "PA-200/300/400",
+      "shortDesc": "A Manual Hand Sealer is a basic, hand-operated heat sealer used to seal thermoplastic bags, films, and laminates. These units are ideal for low-volume packaging tasks in retail shops, small production lines, warehouses, ",
+      "description": "<p>A <strong>Manual Hand Sealer</strong> is a basic, hand-operated heat sealer used to seal thermoplastic bags, films, and laminates. These units are ideal for <strong>low-volume packaging tasks</strong> in retail shops, small production lines, warehouses, labs, and offices.</p><p>The model numbers (PA-200, PA-300, PA-400) typically refer to the <strong>maximum sealing length</strong> in millimeters (200 mm, 300 mm, and 400 mm).</p>",
+      "specifications": {
+        "Category": "sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 2499,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/manual-hand-sealer-pa-200-300-400-1.png",
+      "images": [
+        {
+          "url": "/images/products/manual-hand-sealer-pa-200-300-400-1.png",
+          "alt": "Manual Hand Sealer (PA-200/300/400)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Manual Hand Sealer (PA-200/300/400) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Manual Hand Sealer (PA-200/300/400) for efficient sealing. Perfect for low-volume tasks in retail, labs, and more. Shop now!",
+      "categorySlugs": [
+        "sealer"
+      ]
+    },
+    {
+      "name": "5\" Online Inkjet Printer",
+      "slug": "5-online-inkjet-printer",
+      "sku": "PA-5-ONLINE-I",
+      "modelCode": null,
+      "shortDesc": "A 5\" Online Inkjet Printer is a compact, conveyor-mounted coding and marking system with a 5-inch colour touch screen controller , used for printing variable information on moving products and packages. It is commonly us",
+      "description": "<p>A <strong>5\" Online Inkjet Printer</strong> is a compact, conveyor-mounted coding and marking system with a <strong>5-inch colour touch screen controller</strong>, used for printing variable information on moving products and packages. It is commonly used in <strong>pharma, food, cosmetics, FMCG and industrial packaging lines</strong>.</p><p>As the product moves on the conveyor, the sensor detects the product and triggers the print head. The printer then prints the preset message through a non-contact inkjet method. All message creation and control is done through the <strong>5-inch touch screen HMI</strong>.</p>",
+      "specifications": {
+        "Category": "inkjet-printer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 24999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/5-online-inkjet-printer-1.png",
+      "images": [
+        {
+          "url": "/images/products/5-online-inkjet-printer-1.png",
+          "alt": "5\" Online Inkjet Printer",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "5\" Online Inkjet Printer | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the 5\" Online Inkjet Printer, a compact solution for seamless coding on moving products. Ideal for pharma, food, and industrial packaging.",
+      "categorySlugs": [
+        "inkjet-printer"
+      ]
+    },
+    {
+      "name": "External Vacuum (PA-500T)",
+      "slug": "external-vacuum-pa-500t",
+      "sku": "PA-EXTERNAL-V",
+      "modelCode": "PA-500T",
+      "shortDesc": "An external vacuum packaging machine like the PA‑500T is a semi‑automatic sealer that removes air from packaging bags externally (outside of a chamber) and then heat‑seals the bag edge to create an airtight package . Unl",
+      "description": "<p>An <strong>external vacuum packaging machine</strong> like the <em>PA‑500T</em> is a <strong>semi‑automatic sealer</strong> that <strong>removes air from packaging bags externally</strong> (outside of a chamber) and then <strong>heat‑seals the bag edge</strong> to create an <strong>airtight package</strong>. Unlike chamber vacuum machines where the product is placed inside a sealed chamber, this type only requires the <strong>bag opening</strong> to be positioned under the sealing head.</p>",
+      "specifications": {
+        "Category": "vaccum",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 54999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/external-vacuum-pa-500t-1.png",
+      "images": [
+        {
+          "url": "/images/products/external-vacuum-pa-500t-1.png",
+          "alt": "External Vacuum (PA-500T)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "External Vacuum (PA-500T) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the External Vacuum (PA-500T) for airtight packaging. Shop our online store for the External Vacuum (PA-500T) and seal freshness today!",
+      "categorySlugs": [
+        "vaccum"
+      ]
+    },
+    {
+      "name": "Electric Liquid Filling Machine PA-LT130 (Double Head)",
+      "slug": "electric-filling-machine-pa-lt130-double-head",
+      "sku": "PA-ELECTRIC-F",
+      "modelCode": "Double Head",
+      "shortDesc": "A Double Head Electric Liquid Filling Machine (PA-LT130) is a semi-automatic electric filler designed to dispense precise volumes of liquid into containers using two filling nozzles simultaneously . This dual-head design",
+      "description": "<p>A <strong>Double Head Electric Liquid Filling Machine (PA-LT130)</strong> is a <strong>semi-automatic electric filler</strong> designed to <strong>dispense precise volumes of liquid into containers</strong> using <strong>two filling nozzles simultaneously</strong>. This dual-head design effectively <strong>doubles throughput</strong> compared with single-head systems — ideal for small to medium-scale production environments like food, cosmetics, pharmaceuticals, chemicals, and beverages.</p>",
+      "specifications": {
+        "Category": "filler",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 14999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/electric-filling-machine-pa-lt130-double-head-1.png",
+      "images": [
+        {
+          "url": "/images/products/electric-filling-machine-pa-lt130-double-head-1.png",
+          "alt": "Electric Liquid Filling Machine PA-LT130 (Double Head)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Electric Liquid Filling Machine PA-LT130 (Double Head)",
+      "seoDescription": "Discover the Electric Liquid Filling Machine PA-LT130 (Double Head) for efficient, precise liquid dispensing. Perfect for boosting production.",
+      "categorySlugs": [
+        "filler"
+      ]
+    },
+    {
+      "name": "Conveyor 1.5M (PA-200mm)",
+      "slug": "conveyor-1-5m-pa-200mm",
+      "sku": "PA-CONVEYOR-1",
+      "modelCode": "PA-200mm",
+      "shortDesc": "A 1.5 m (1500 mm) long and ~200 mm wide belt conveyor is a horizontal material handling system used to transfer products smoothly between machines or stations — for example, feeding items into inkjet printers, labelers, ",
+      "description": "<p>A <strong>1.5 m (1500 mm) long and ~200 mm wide belt conveyor</strong> is a <strong>horizontal material handling system</strong> used to transfer products smoothly between machines or stations — for example, feeding items into <strong>inkjet printers, labelers, sealers, or packing stations</strong>. Conveyors like these are common in <strong>packaging lines, assembly areas, inspection stations, and production environments</strong>.&nbsp;Conveyor 1.5M (PA-200mm)</p>",
+      "specifications": {
+        "Category": "conveyor",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/conveyor-1-5m-pa-200mm-1.png",
+      "images": [
+        {
+          "url": "/images/products/conveyor-1-5m-pa-200mm-1.png",
+          "alt": "Conveyor 1.5M (PA-200mm)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Conveyor 1.5M (PA-200mm) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the perfect Conveyor 1.5M (PA-200mm) for smooth product transfers between stations. Ideal for packaging lines and production environments.",
+      "categorySlugs": [
+        "conveyor"
+      ]
+    },
+    {
+      "name": "Semi-automatic Box Strapping (PA-B90)",
+      "slug": "semi-automatic-box-strapping-pa-b90",
+      "sku": "PA-SEMI-AUTOM",
+      "modelCode": "PA-B90",
+      "shortDesc": "Unlike fully automatic strapping machines that detect a package and strap it without user action, semi-automatic models require manual placement of the strap loop around the package before the machine automatically tensi",
+      "description": "<p>Unlike fully automatic strapping machines that detect a package and strap it without user action, semi-automatic models <strong>require manual placement of the strap loop around the package</strong> before the machine automatically tensiones and seals it. This approach balances <strong>speed with cost-effectiveness</strong> for mid-level packaging needs&nbsp;Semi-automatic Box Strapping (PA-B90)</p>",
+      "specifications": {
+        "Category": "box-strapping",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 41999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/semi-automatic-box-strapping-pa-b90-1.png",
+      "images": [
+        {
+          "url": "/images/products/semi-automatic-box-strapping-pa-b90-1.png",
+          "alt": "Semi-automatic Box Strapping (PA-B90)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Semi-automatic Box Strapping (PA-B90) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the cost-effective Semi-automatic Box Strapping (PA-B90) for mid-level packaging. Perfect balance between speed and affordability.",
+      "categorySlugs": [
+        "box-strapping"
+      ]
+    },
+    {
+      "name": "Table Top Vacuum (PA - 260/A3)",
+      "slug": "table-top-vacuum-pa-260-a3",
+      "sku": "PA-TABLE-TOP-",
+      "modelCode": "PA - 260/A3",
+      "shortDesc": "A table top vacuum packaging machine is a compact single‑chamber vacuum sealer where the product and bag are placed inside a chamber and the machine removes air, then seals the bag airtight . This type is especially suit",
+      "description": "<p>A <strong>table top vacuum packaging machine</strong> is a <strong>compact single‑chamber vacuum sealer</strong> where the product and bag are placed inside a chamber and the machine <strong>removes air, then seals the bag airtight</strong>. This type is especially suited for <strong>limited spaces</strong>, counters, kitchens, small factories, retail outlets, labs, and food service environments.&nbsp;Table Top Vacuum (PA - 260/A3)</p>",
+      "specifications": {
+        "Category": "vaccum",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 34999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/table-top-vacuum-pa-260-a3-1.png",
+      "images": [
+        {
+          "url": "/images/products/table-top-vacuum-pa-260-a3-1.png",
+          "alt": "Table Top Vacuum (PA - 260/A3)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Table Top Vacuum (PA - 260/A3) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the compact efficiency of the Table Top Vacuum (PA - 260/A3). Ideal for kitchens and small spaces, this vacuum sealer ensures airtight packaging.",
+      "categorySlugs": [
+        "vaccum"
+      ]
+    },
+    {
+      "name": "Band Sealer Horizontal (SS PA-B900)",
+      "slug": "band-sealer-horizontal-ss-pa-b900",
+      "sku": "PA-BAND-SEALE",
+      "modelCode": "SS PA-B900",
+      "shortDesc": "A horizontal band sealer is a continuous pouch sealing machine used to create strong, uniform seals on filled bags or pouches lying horizontally. Machines like the Stainless Steel Horizontal Band Sealer or similar models",
+      "description": "<p>A <strong>horizontal band sealer</strong> is a continuous pouch sealing machine used to create strong, uniform seals on filled bags or pouches lying horizontally. Machines like the <strong>Stainless Steel Horizontal Band Sealer</strong> or similar models in the SS PA-B900 class are designed for medium- to high-volume packaging in industries like food processing, pharmaceuticals, chemicals, cosmetics, and FMCG</p>",
+      "specifications": {
+        "Category": "sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 24999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/band-sealer-horizontal-ss-pa-b900-1.png",
+      "images": [
+        {
+          "url": "/images/products/band-sealer-horizontal-ss-pa-b900-1.png",
+          "alt": "Band Sealer Horizontal (SS PA-B900)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Band Sealer Horizontal (SS PA-B900) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Explore the Band Sealer Horizontal (SS PA-B900) for efficient, high-volume packaging. Ideal for industries needing reliable Band Sealer Horizontal (SS PA-B900).",
+      "categorySlugs": [
+        "sealer"
+      ]
+    },
+    {
+      "name": "Band Sealer Horizontal MS (PA-B900)",
+      "slug": "band-sealer-horizontal-ms-pa-b900",
+      "sku": "PA-BAND-SEALE",
+      "modelCode": "PA-B900",
+      "shortDesc": "A horizontal band sealer with a mild steel (MS) body is a continuous thermal sealing machine used to seal filled bags and pouches horizontally . It features a motorized conveyor and heated sealing belts that pull the pou",
+      "description": "<p>A <strong>horizontal band sealer with a mild steel (MS) body</strong> is a <strong>continuous thermal sealing machine</strong> used to <strong>seal filled bags and pouches horizontally</strong>. It features a <strong>motorized conveyor and heated sealing belts</strong> that pull the pouch through a sealing zone, fusing the bag’s open top to create a <strong>secure, airtight seal</strong>. These machines are ideal for <strong>low to medium volume</strong> packaging operations.&nbsp;Band Sealer Horizontal MS (PA-B900)</p>",
+      "specifications": {
+        "Category": "sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 12999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/band-sealer-horizontal-ms-pa-b900-1.png",
+      "images": [
+        {
+          "url": "/images/products/band-sealer-horizontal-ms-pa-b900-1.png",
+          "alt": "Band Sealer Horizontal MS (PA-B900)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Band Sealer Horizontal MS (PA-B900) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the Band Sealer Horizontal MS (PA-B900) for efficient sealing. Ideal for low to medium packaging, the Band Sealer Horizontal MS (PA-B900) ensures airtight security.",
+      "categorySlugs": [
+        "sealer"
+      ]
+    },
+    {
+      "name": "Induction Sealer",
+      "slug": "induction-sealer",
+      "sku": "PA-INDUCTION-",
+      "modelCode": null,
+      "shortDesc": "An Induction Sealer is an automatic sealing system used to hermetically seal containers using an induction heating process. It is mainly used to seal plastic and glass bottles/jars with aluminium foil liners inside the c",
+      "description": "<p>An <strong>Induction Sealer</strong> is an automatic sealing system used to hermetically seal containers using an induction heating process. It is mainly used to seal <strong>plastic and glass bottles/jars with aluminium foil liners</strong> inside the cap, providing leak-proof and tamper-evident sealing.</p><p>After the bottle is filled and capped, it passes under the induction sealing head on a conveyor. The induction coil generates an electromagnetic field that heats the aluminium foil liner inside the cap. The heat melts the polymer layer of the liner and bonds it to the container mouth, creating a strong and airtight seal.</p>",
+      "specifications": {
+        "Category": "induction-sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 0,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": false,
+      "ribbon": null,
+      "primaryImage": "/images/products/induction-sealer-1.png",
+      "images": [
+        {
+          "url": "/images/products/induction-sealer-1.png",
+          "alt": "Induction Sealer",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Induction Sealer | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover top-quality Induction Sealer solutions for leak-proof, tamper-evident sealing. Shop our Induction Sealer selection for reliable performance.",
+      "categorySlugs": [
+        "induction-sealer"
+      ]
+    },
+    {
+      "name": "Band Sealer Vertical SS (PA-B900)",
+      "slug": "band-sealer-vertical-ss-pa-b900",
+      "sku": "PA-BAND-SEALE",
+      "modelCode": "PA-B900",
+      "shortDesc": "A Vertical Band Sealer (SS body) is a continuous heat sealing machine designed to seal pre-filled pouches in an upright/vertical position . It uses heated sealing bands and a motorized conveyor to press and fuse the pouc",
+      "description": "<p>A <strong>Vertical Band Sealer (SS body)</strong> is a <strong>continuous heat sealing machine</strong> designed to seal pre-filled pouches <strong>in an upright/vertical position</strong>. It uses <strong>heated sealing bands and a motorized conveyor</strong> to press and fuse the pouch mouth as it moves forward. These machines are especially useful when packaging <strong>powders, liquids, semi-liquids, or bulk products</strong> where upright orientation prevents spillage and improves handling efficiency&nbsp;Band Sealer Vertical SS (PA-B900)</p>",
+      "specifications": {
+        "Category": "sealer",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 16999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/band-sealer-vertical-ss-pa-b900-1.png",
+      "images": [
+        {
+          "url": "/images/products/band-sealer-vertical-ss-pa-b900-1.png",
+          "alt": "Band Sealer Vertical SS (PA-B900)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Band Sealer Vertical SS (PA-B900) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the efficiency of our Band Sealer Vertical SS (PA-B900). Perfect for sealing pouches upright, the Band Sealer Vertical SS (PA-B900) ensures no spills.",
+      "categorySlugs": [
+        "sealer"
+      ]
+    },
+    {
+      "name": "Semi-automatic Labelling (PA-50)",
+      "slug": "semi-automatic-labelling-pa-50",
+      "sku": "PA-SEMI-AUTOM",
+      "modelCode": "PA-50",
+      "shortDesc": "The PA-50 Semi-Automatic Labelling Machine is a bench-top labelling device designed to help small and medium-scale packaging operations apply self-adhesive labels efficiently and accurately. Unlike fully automatic system",
+      "description": "<p>The <strong>PA-50 Semi-Automatic Labelling Machine</strong> is a <strong>bench-top labelling device</strong> designed to help small and medium-scale packaging operations apply self-adhesive labels efficiently and accurately. Unlike fully automatic systems, it combines <strong>manual handling with automated label dispensing</strong>, offering <strong>better speed and consistency than hand-labelling</strong> while keeping costs and complexity low.</p>",
+      "specifications": {
+        "Category": "labelling",
+        "Machine Grade": "Industrial Heavy-Duty",
+        "Power": "220V / 50Hz Single Phase (or 3-Phase Industrial)",
+        "Warranty": "1 Year Manufacturer Warranty & Pan-India Support"
+      },
+      "price": 39999,
+      "comparePrice": null,
+      "stock": 15,
+      "inStock": true,
+      "isVisible": true,
+      "isFeatured": true,
+      "ribbon": null,
+      "primaryImage": "/images/products/semi-automatic-labelling-pa-50-1.png",
+      "images": [
+        {
+          "url": "/images/products/semi-automatic-labelling-pa-50-1.png",
+          "alt": "Semi-automatic Labelling (PA-50)",
+          "sortOrder": 0
+        }
+      ],
+      "seoTitle": "Semi-automatic Labelling (PA-50) | Manufacturers Suppliers, Exporters In Mumbai India Vasai | Pack Perfect",
+      "seoDescription": "Discover the PA-50 Semi-Automatic Labelling Machine for efficient, cost-effective labelling. Ideal for small-scale operations. Get yours now!",
+      "categorySlugs": [
+        "labelling"
+      ]
+    }
+  ],
+  "galleryItems": [
+    {
+      "title": "Packperfect Packaging Machine #1",
+      "category": "Filling & Packing",
+      "imageUrl": "/images/gallery/gallery-1.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 1
+    },
+    {
+      "title": "Packperfect Packaging Machine #2",
+      "category": "Sealing & Vacuum",
+      "imageUrl": "/images/gallery/gallery-2.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 2
+    },
+    {
+      "title": "Packperfect Packaging Machine #3",
+      "category": "Coding & Strapping",
+      "imageUrl": "/images/gallery/gallery-3.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 3
+    },
+    {
+      "title": "Packperfect Packaging Machine #4",
+      "category": "Filling & Packing",
+      "imageUrl": "/images/gallery/gallery-4.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 4
+    },
+    {
+      "title": "Packperfect Packaging Machine #5",
+      "category": "Sealing & Vacuum",
+      "imageUrl": "/images/gallery/gallery-5.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 5
+    },
+    {
+      "title": "Packperfect Packaging Machine #6",
+      "category": "Coding & Strapping",
+      "imageUrl": "/images/gallery/gallery-6.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 6
+    },
+    {
+      "title": "Packperfect Packaging Machine #7",
+      "category": "Filling & Packing",
+      "imageUrl": "/images/gallery/gallery-7.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 7
+    },
+    {
+      "title": "Packperfect Packaging Machine #8",
+      "category": "Sealing & Vacuum",
+      "imageUrl": "/images/gallery/gallery-8.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 8
+    },
+    {
+      "title": "Packperfect Packaging Machine #9",
+      "category": "Coding & Strapping",
+      "imageUrl": "/images/gallery/gallery-9.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 9
+    },
+    {
+      "title": "Packperfect Packaging Machine #10",
+      "category": "Filling & Packing",
+      "imageUrl": "/images/gallery/gallery-10.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 10
+    },
+    {
+      "title": "Packperfect Packaging Machine #11",
+      "category": "Sealing & Vacuum",
+      "imageUrl": "/images/gallery/gallery-11.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 11
+    },
+    {
+      "title": "Packperfect Packaging Machine #12",
+      "category": "Coding & Strapping",
+      "imageUrl": "/images/gallery/gallery-12.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 12
+    },
+    {
+      "title": "Packperfect Packaging Machine #13",
+      "category": "Filling & Packing",
+      "imageUrl": "/images/gallery/gallery-13.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 13
+    },
+    {
+      "title": "Packperfect Packaging Machine #14",
+      "category": "Sealing & Vacuum",
+      "imageUrl": "/images/gallery/gallery-14.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 14
+    },
+    {
+      "title": "Packperfect Packaging Machine #15",
+      "category": "Coding & Strapping",
+      "imageUrl": "/images/gallery/gallery-15.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 15
+    },
+    {
+      "title": "Packperfect Packaging Machine #16",
+      "category": "Filling & Packing",
+      "imageUrl": "/images/gallery/gallery-16.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 16
+    },
+    {
+      "title": "Packperfect Packaging Machine #17",
+      "category": "Sealing & Vacuum",
+      "imageUrl": "/images/gallery/gallery-17.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 17
+    },
+    {
+      "title": "Packperfect Packaging Machine #18",
+      "category": "Coding & Strapping",
+      "imageUrl": "/images/gallery/gallery-18.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 18
+    },
+    {
+      "title": "Packperfect Packaging Machine #19",
+      "category": "Filling & Packing",
+      "imageUrl": "/images/gallery/gallery-19.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 19
+    },
+    {
+      "title": "Packperfect Packaging Machine #20",
+      "category": "Sealing & Vacuum",
+      "imageUrl": "/images/gallery/gallery-20.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 20
+    },
+    {
+      "title": "Packperfect Packaging Machine #21",
+      "category": "Coding & Strapping",
+      "imageUrl": "/images/gallery/gallery-21.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 21
+    },
+    {
+      "title": "Packperfect Packaging Machine #22",
+      "category": "Filling & Packing",
+      "imageUrl": "/images/gallery/gallery-22.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 22
+    },
+    {
+      "title": "Packperfect Packaging Machine #23",
+      "category": "Sealing & Vacuum",
+      "imageUrl": "/images/gallery/gallery-23.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 23
+    },
+    {
+      "title": "Packperfect Packaging Machine #24",
+      "category": "Coding & Strapping",
+      "imageUrl": "/images/gallery/gallery-24.png",
+      "caption": "Industrial grade packaging machinery supplied & installed across India.",
+      "sortOrder": 24
+    }
+  ],
+  "clientLogos": [
+    {
+      "name": "Valued Client 1",
+      "imageUrl": "/images/clients/client-1.png",
+      "sortOrder": 1
+    },
+    {
+      "name": "Valued Client 2",
+      "imageUrl": "/images/clients/client-2.png",
+      "sortOrder": 2
+    },
+    {
+      "name": "Valued Client 3",
+      "imageUrl": "/images/clients/client-3.png",
+      "sortOrder": 3
+    },
+    {
+      "name": "Valued Client 4",
+      "imageUrl": "/images/clients/client-4.png",
+      "sortOrder": 4
+    },
+    {
+      "name": "Valued Client 5",
+      "imageUrl": "/images/clients/client-5.png",
+      "sortOrder": 5
+    },
+    {
+      "name": "Valued Client 6",
+      "imageUrl": "/images/clients/client-6.png",
+      "sortOrder": 6
+    },
+    {
+      "name": "Valued Client 7",
+      "imageUrl": "/images/clients/client-7.png",
+      "sortOrder": 7
+    },
+    {
+      "name": "Valued Client 8",
+      "imageUrl": "/images/clients/client-8.png",
+      "sortOrder": 8
+    },
+    {
+      "name": "Valued Client 9",
+      "imageUrl": "/images/clients/client-9.png",
+      "sortOrder": 9
+    },
+    {
+      "name": "Valued Client 10",
+      "imageUrl": "/images/clients/client-10.png",
+      "sortOrder": 10
+    },
+    {
+      "name": "Valued Client 11",
+      "imageUrl": "/images/clients/client-11.png",
+      "sortOrder": 11
+    },
+    {
+      "name": "Valued Client 12",
+      "imageUrl": "/images/clients/client-12.png",
+      "sortOrder": 12
+    },
+    {
+      "name": "Valued Client 13",
+      "imageUrl": "/images/clients/client-13.png",
+      "sortOrder": 13
+    },
+    {
+      "name": "Valued Client 14",
+      "imageUrl": "/images/clients/client-14.png",
+      "sortOrder": 14
+    }
+  ]
+}
