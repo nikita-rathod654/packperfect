@@ -74,8 +74,9 @@ export default async function HomePage() {
         </div>
       )}
 
+ 
       {/* Signed-in Workspace Bar */}
-      <section className="w-full px-3 sm:px-6 lg:px-8 xl:px-10 pt-4">
+<section className="w-full px-3 sm:px-6 lg:px-8 xl:px-10 pt-4 -mb-1">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-xs">
           <div className="flex items-center gap-2.5 text-sm">
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-orange-50 text-orange-600 shrink-0">

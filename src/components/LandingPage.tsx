@@ -175,7 +175,7 @@ export function LandingPage({
               <div className="rounded-2xl border border-white/15 bg-white/10 p-3 sm:p-4 backdrop-blur-xs shadow-2xl space-y-3">
                 <div className="overflow-hidden rounded-xl bg-white">
                   <img
-                    src="/images/site/about-hero.jpg"
+                    src="/images/site/about-banners.png"
                     alt="PackPerfect Industrial Packaging Machinery"
                     className="h-56 sm:h-68 w-full object-cover"
                   />
